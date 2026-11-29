@@ -11,7 +11,7 @@
 
 ## Tune Build Sheets
 
-The latest review is [Datalog-v020](docs/2026-11-25-v020-review.md), assumed on `v009`. `v010` ([v010 recovery](tunes/v010-recovery-README.md)) was logged in `Datalog-v021`–`v026`; the next ready-to-build trial is [v011 O2 heater duty cycle](tunes/v011-o2-heater-README.md) (`ECM 32916` → `100%`) after checking for exhaust leaks and `B1S1` heater power/ground.
+The latest review is [Datalog-v026 – v028](docs/2026-11-29-v026-v028-review.md), confirming `v011` ([v011 O2 heater](tunes/v011-o2-heater-README.md)) in `Datalog-v027`–`v028` (`STFT +0.55%`, `AEM 14.59 AFR`, zero stalls, `955 / 913 / 832 RPM` catches); the next ready-to-build trial is [v012 low-speed dashpot clip](tunes/v012-dashpot-clip-README.md) (`ECM 32945` `0 / 10 / 15 mph`: `0.25 -> 0.40 lb/min`) from that exact `v011` file.
 
 Nic confirmed **`v006`** for the November 23 logs after the upstream O₂ replacement. Warm parked idle held near 950 RPM. The first light-throttle drive had three closed-throttle dips below 650 RPM. Nic subsequently confirmed the combined `v007` + `v008` edits for `Datalog-v019`; recovery remains unstable. Use that combined file as the parent and rollback for `v009`.
 

@@ -179,10 +179,23 @@
       "bytes": null,
       "parent": null,
       "rollback": null,
-      "status": "Build sheet ready; unbuilt and unvalidated. Parent/rollback: exact v010-recovery.hpt used for Datalog-v026; filename/hash pending.",
+      "status": "Logged in Datalog-v027 (O2 swing restored 0.30-0.89 V) and Datalog-v028 (warm idle & 2,150-3,000 RPM holds within +-0.85% STFT / 14.49-14.63 AFR, zero stalls, catches 955 / 913 / 832 RPM); parent and rollback for v012; exact .hpt SHA-256 pending.",
       "summary": "Raises O2S1 Heater Duty Cycle (ECM 32916) to 100% across all rows to keep post-turbo downstream O2 B1S1 hot at idle.",
       "parameter_changes": [
         "ECM 32916 (O2S1 Heater Duty Cycle at rows 31/72/73/255/255): 75/50/35/35/35 -> 100.00%"
+      ]
+    },
+    {
+      "revision": "v012",
+      "filename": "v012-dashpot-clip.hpt",
+      "sha256": null,
+      "bytes": null,
+      "parent": "v011-o2-heater.hpt",
+      "rollback": "v011-o2-heater.hpt",
+      "status": "Build sheet ready; unbuilt and unvalidated. Parent/rollback: exact v011-o2-heater.hpt used for Datalog-v028; filename/hash pending.",
+      "summary": "Raises low-speed Idle Dashpot Max Clip vs. VSS (ECM 32945) at 0/10/15 mph from 0.25 to 0.40 lb/min on v011 to eliminate the 3,000 RPM second dip (831.5 RPM) and add headroom for closed-area moving stops while keeping MAF untouched.",
+      "parameter_changes": [
+        "ECM 32945 (Idle Dashpot Max Clip vs. VSS at 0/10/15 mph): 0.25 -> 0.40 lb/min"
       ]
     }
   ],

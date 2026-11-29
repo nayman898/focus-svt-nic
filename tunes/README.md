@@ -4,9 +4,11 @@ All tune binaries (`.hpt`) and calibration documentation live here.
 
 ### Revision Guides
 
-- **Next Trial (`v011`):** [O2 Heater Duty Cycle Build Sheet](v011-o2-heater-README.md). Raises `ECM 32916` (`O2S1 Heater Duty Cycle`) to `100%` on `v010` to keep post-turbo downstream `O2 B1S1` hot at idle.
+- **Next Trial (`v012`):** [Low-Speed Dashpot Clip Build Sheet](v012-dashpot-clip-README.md). Raises `ECM 32945` (`Idle Dashpot Max Clip vs. VSS`) at `0 / 10 / 15 mph` from `0.25` to `0.40 lb/min` on `v011` after the `831.5 RPM` (`9.20 s` settle) dip following the `3,041 RPM` release in `Datalog-v028`.
 
-- **Latest Logged (`v010`):** [Recovery Build Sheet](v010-recovery-README.md). Unclips low-speed dashpot (`ECM 32945`), raises idle spark floor (`ECM 44582`), sets `1,050 RPM` idle (`ECM 44218/44217`), and raises DFCO exit (`ECM 2291`) on `v009`.
+- **Latest Logged (`v011`):** [O2 Heater Duty Cycle Build Sheet](v011-o2-heater-README.md). Logged in `Datalog-v027` (`O2` swing restored `0.30–0.89 V`) and `Datalog-v028` (`STFT +0.55%`, `AEM 14.59 AFR`, zero stalls, catches `955 / 913 / 832 RPM`); serves as parent and rollback for `v012`.
+
+- **Prior Logged (`v010`):** [Recovery Build Sheet](v010-recovery-README.md). Unclips low-speed dashpot (`ECM 32945`), raises idle spark floor (`ECM 44582`), sets `1,050 RPM` idle (`ECM 44218/44217`), and raises DFCO exit (`ECM 2291`) on `v009`.
 
 - **Latest Assumed Logged Recipe (`v009`):** [Return-to-Idle Airflow Build Sheet](v009-return-to-idle-README.md). Add earlier and longer dashpot airflow support from the exact combined v007 + v008 file used for Datalog-v019; includes a staged path to a controlled moving test.
 - **Earlier Decay Recipe (`v007`):** [Idle Handoff Build Sheet](v007-idle-handoff-README.md). Test two low-flow dashpot decay edits from the exact `v006` file, with `v006` as rollback.
