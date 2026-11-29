@@ -192,10 +192,24 @@
       "bytes": null,
       "parent": "v011-o2-heater.hpt",
       "rollback": "v011-o2-heater.hpt",
-      "status": "Build sheet ready; unbuilt and unvalidated. Parent/rollback: exact v011-o2-heater.hpt used for Datalog-v028; filename/hash pending.",
+      "status": "Logged in Drive-log-v002 (900/911/920 RPM parked catches PASS, driving FPDC <= 36.1%, FRPS ~40 psi, rolling dip 752.5 RPM and 637.8 s stall at -7.0 deg ECM 44583); parent and rollback for v013; exact .hpt SHA-256 pending.",
       "summary": "Raises low-speed Idle Dashpot Max Clip vs. VSS (ECM 32945) at 0/10/15 mph from 0.25 to 0.40 lb/min on v011 to eliminate the 3,000 RPM second dip (831.5 RPM) and add headroom for closed-area moving stops while keeping MAF untouched.",
       "parameter_changes": [
         "ECM 32945 (Idle Dashpot Max Clip vs. VSS at 0/10/15 mph): 0.25 -> 0.40 lb/min"
+      ]
+    },
+    {
+      "revision": "v013",
+      "filename": "v013-decel-spark.hpt",
+      "sha256": null,
+      "bytes": null,
+      "parent": "v012-dashpot-clip.hpt",
+      "rollback": "v012-dashpot-clip.hpt",
+      "status": "Build sheet ready; unbuilt and unvalidated. Parent/rollback: exact v012-dashpot-clip.hpt used for Drive-log-v002; filename/hash pending.",
+      "summary": "Raises 1,000 RPM high-load Borderline spark floor (ECM 44583) and 800/1,000 RPM Closed-Throttle Decel spark (ECM 44605) on v012 to prevent -7 deg ATDC reversion stalls and 5 deg rolling-decel dips while keeping all >= 1,850 RPM boost spark and MAF cells untouched.",
+      "parameter_changes": [
+        "ECM 44583 (Spark Borderline Knock vs. RPM vs. Load at 1,000 RPM @ 0.80/2.00 Load): -7.00/-7.31 -> +5.00/+4.00 deg",
+        "ECM 44605 (Spark Decel vs. RPM vs. ECT at 800/1,000 RPM @ rows 60/100): 5.00 -> 10.00 deg"
       ]
     }
   ],
