@@ -4,7 +4,9 @@ All tune binaries (`.hpt`) and calibration documentation live here.
 
 ### Revision Guides
 
-- **Next Trial (`v014`):** [EVAP Canister Purge Disable Build Sheet](v014-evap-purge-disable-README.md). Disables `ECM 45691 / 45692` (EVAP Canister Purge Switch & Switch A) on `v013` to eliminate `-16% to -55%` phantom vapor fuel cuts and rolling clutch-in lean-flameout stalls (`PW = 0.716–0.940 ms`, `AEM = 18.01 AFR`) in `Drive-log-v003`.
+- **Next Trial (`v015`):** [MAF Curve Trim Build Sheet](v015-maf-trim-README.md). Smoothly trims `ECM 12163` (`0.38–2.60 V`) by `-6% to -18%` on `v014` to remove the `-13% to -21%` rich bias and rolling clutch-in flooding (`2.80–4.80 V` untouched).
+
+- **Latest Logged (`v014`):** [EVAP Canister Purge Disable Build Sheet](v014-evap-purge-disable-README.md). Logged in `Drive-log-v004` (EVAP lean flameouts eliminated, `base PW/Load` `5.39`, `AEM`/`O2` aligned `14.5 AFR`, rich flooding on 2 rolling dips due to `-13% to -21%` MAF bias); parent and rollback for `v015`.
 
 - **Latest Logged (`v013`):** [Low-RPM Decel & Anti-Stall Spark Build Sheet](v013-decel-spark-README.md). Logged in `Drive-log-v003` (`9.75°` median decel spark, zero `-7°` Borderline events, `FP Cmd DC <= 34.3%`, 2 rolling lean-flameout stalls at `PW = 0.716–0.940 ms`); parent and rollback for `v014`.
 

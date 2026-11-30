@@ -219,11 +219,24 @@
       "bytes": null,
       "parent": "v013-decel-spark.hpt",
       "rollback": "v013-decel-spark.hpt",
-      "status": "Build sheet ready; unbuilt and unvalidated. Parent/rollback: exact v013-decel-spark.hpt used for Drive-log-v003; filename/hash pending.",
+      "status": "Logged in Drive-log-v004 (EVAP lean flameouts eliminated, base PW/Load 5.39, wideband/O2 aligned 14.5 AFR, rich flooding on 2 rolling dips due to -13% to -21% MAF curve); parent and rollback for v015; exact .hpt SHA-256 pending.",
       "summary": "Disables EVAP Canister Purge Switch (ECM 45691) and Switch A (ECM 45692) on v013 to stop -16% to -55% phantom vapor fuel cuts causing rolling clutch-in lean-flameout stalls (PW 0.716-0.940 ms, AEM 18.01 AFR) in Drive-log-v003.",
       "parameter_changes": [
         "ECM 45691 (EVAP Canister Purge Switch): Enabled -> Disabled",
         "ECM 45692 (EVAP Canister Purge Switch A): Enabled -> Disabled"
+      ]
+    },
+    {
+      "revision": "v015",
+      "filename": "v015-maf-trim.hpt",
+      "sha256": null,
+      "bytes": null,
+      "parent": "v014-evap-purge-disable.hpt",
+      "rollback": "v014-evap-purge-disable.hpt",
+      "status": "Build sheet ready; unbuilt and unvalidated. Parent/rollback: exact v014-evap-purge-disable.hpt used for Drive-log-v004; filename/hash pending.",
+      "summary": "Smoothly trims ECM 12163 (MAF Airflow vs. Voltage) by -6% to -18% across 0.38-2.60 V on v014 to remove the -13% to -21% rich bias causing -25% STFT and rolling clutch-in rich flooding, while leaving 2.80-4.80 V untouched.",
+      "parameter_changes": [
+        "ECM 12163 (MAF Airflow vs. Voltage, 0.38-2.60 V): -5.9% to -18.0% trim (2.80-4.80 V untouched)"
       ]
     }
   ],

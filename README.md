@@ -11,7 +11,7 @@
 
 ## Tune Build Sheets
 
-The latest review is [Drive-log-v003](docs/2026-11-29-drive-v003-review.md), confirming `v013` ([v013 decel & anti-stall spark](tunes/v013-decel-spark-README.md)) eliminated all `-7°` Borderline events (`9.75°` median decel spark) while newly logged `Injector PW (6202)` exposed EVAP purge lean-flameout stalls (`PW = 0.716–0.940 ms`, `AEM = 18.01 AFR`); the next ready-to-build trial is [v014 EVAP canister purge disable](tunes/v014-evap-purge-disable-README.md) (`ECM 45691 / 45692`: `Enabled -> Disabled`) from that exact `v013` file.
+The latest review is [Drive-log-v004](docs/2026-11-29-drive-v004-review.md) on `v014`: EVAP lean flameouts are gone (`base PW/Load` `5.39`) and `AEM` + `O2 B1S1` agree (`14.5 AFR`), leaving a `-13% to -21%` rich MAF bias (`0.8–2.2 V`). The next ready-to-build trial is [v015 MAF curve trim](tunes/v015-maf-trim-README.md) (`ECM 12163` `0.38–2.60 V`).
 
 Nic confirmed **`v006`** for the November 23 logs after the upstream O₂ replacement. Warm parked idle held near 950 RPM. The first light-throttle drive had three closed-throttle dips below 650 RPM. Nic subsequently confirmed the combined `v007` + `v008` edits for `Datalog-v019`; recovery remains unstable. Use that combined file as the parent and rollback for `v009`.
 
