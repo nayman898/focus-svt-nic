@@ -11,7 +11,7 @@
 
 ## Tune Build Sheets
 
-The latest review is [Drive-log-v002](docs/2026-11-29-drive-v002-review.md), confirming `v012` ([v012 dashpot clip](tunes/v012-dashpot-clip-README.md)) on parked catches (`900 / 911 / 920 RPM` PASS, `36.1%` max driving `FP Cmd DC`); the next ready-to-build trial is [v013 decel & anti-stall spark](tunes/v013-decel-spark-README.md) (`ECM 44583` `1,000 RPM` + `ECM 44605` `800/1,000 RPM`) from that exact `v012` file.
+The latest review is [Drive-log-v003](docs/2026-11-29-drive-v003-review.md), confirming `v013` ([v013 decel & anti-stall spark](tunes/v013-decel-spark-README.md)) eliminated all `-7°` Borderline events (`9.75°` median decel spark) while newly logged `Injector PW (6202)` exposed EVAP purge lean-flameout stalls (`PW = 0.716–0.940 ms`, `AEM = 18.01 AFR`); the next ready-to-build trial is [v014 EVAP canister purge disable](tunes/v014-evap-purge-disable-README.md) (`ECM 45691 / 45692`: `Enabled -> Disabled`) from that exact `v013` file.
 
 Nic confirmed **`v006`** for the November 23 logs after the upstream O₂ replacement. Warm parked idle held near 950 RPM. The first light-throttle drive had three closed-throttle dips below 650 RPM. Nic subsequently confirmed the combined `v007` + `v008` edits for `Datalog-v019`; recovery remains unstable. Use that combined file as the parent and rollback for `v009`.
 

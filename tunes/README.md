@@ -4,9 +4,11 @@ All tune binaries (`.hpt`) and calibration documentation live here.
 
 ### Revision Guides
 
-- **Next Trial (`v013`):** [Low-RPM Decel & Anti-Stall Spark Build Sheet](v013-decel-spark-README.md). Raises `ECM 44583` (`1,000 RPM @ 0.80/2.00 Load`: `-7.00/-7.31 -> +5.00/+4.00°`) and `ECM 44605` (`800/1,000 RPM @ Row 60/100`: `5.00 -> 10.00°`) on `v012` to prevent the `-7°` BOV-reversion stall (`637.8 s`) and `5°` rolling-decel dip (`752.5 RPM`) in `Drive-log-v002`.
+- **Next Trial (`v014`):** [EVAP Canister Purge Disable Build Sheet](v014-evap-purge-disable-README.md). Disables `ECM 45691 / 45692` (EVAP Canister Purge Switch & Switch A) on `v013` to eliminate `-16% to -55%` phantom vapor fuel cuts and rolling clutch-in lean-flameout stalls (`PW = 0.716–0.940 ms`, `AEM = 18.01 AFR`) in `Drive-log-v003`.
 
-- **Latest Logged (`v012`):** [Low-Speed Dashpot Clip Build Sheet](v012-dashpot-clip-README.md). Logged in `Drive-log-v002` (`900 / 911 / 920 RPM` parked PASS, `36.1%` max driving `FP Cmd DC`, `637.8 s` `-7°` stall / `752.5 RPM` `5°` rolling dip); parent and rollback for `v013`.
+- **Latest Logged (`v013`):** [Low-RPM Decel & Anti-Stall Spark Build Sheet](v013-decel-spark-README.md). Logged in `Drive-log-v003` (`9.75°` median decel spark, zero `-7°` Borderline events, `FP Cmd DC <= 34.3%`, 2 rolling lean-flameout stalls at `PW = 0.716–0.940 ms`); parent and rollback for `v014`.
+
+- **Prior Logged (`v012`):** [Low-Speed Dashpot Clip Build Sheet](v012-dashpot-clip-README.md). Logged in `Drive-log-v002` (`900 / 911 / 920 RPM` parked PASS, `36.1%` max driving `FP Cmd DC`, `637.8 s` `-7°` stall / `752.5 RPM` `5°` rolling dip); parent and rollback for `v013`.
 
 - **Prior Logged (`v011`):** [O2 Heater Duty Cycle Build Sheet](v011-o2-heater-README.md). Logged in `Datalog-v027` (`O2` swing restored `0.30–0.89 V`) and `Datalog-v028` (`STFT +0.55%`, `AEM 14.59 AFR`, zero stalls, catches `955 / 913 / 832 RPM`).
 

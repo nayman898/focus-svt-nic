@@ -205,11 +205,25 @@
       "bytes": null,
       "parent": "v012-dashpot-clip.hpt",
       "rollback": "v012-dashpot-clip.hpt",
-      "status": "Build sheet ready; unbuilt and unvalidated. Parent/rollback: exact v012-dashpot-clip.hpt used for Drive-log-v002; filename/hash pending.",
+      "status": "Logged in Drive-log-v003 (9.75 deg median decel spark, zero -7 deg Borderline events, FPDC <= 34.3%, 2 rolling lean-flameout stalls at PW 0.716-0.940 ms); parent and rollback for v014; exact .hpt SHA-256 pending.",
       "summary": "Raises 1,000 RPM high-load Borderline spark floor (ECM 44583) and 800/1,000 RPM Closed-Throttle Decel spark (ECM 44605) on v012 to prevent -7 deg ATDC reversion stalls and 5 deg rolling-decel dips while keeping all >= 1,850 RPM boost spark and MAF cells untouched.",
       "parameter_changes": [
         "ECM 44583 (Spark Borderline Knock vs. RPM vs. Load at 1,000 RPM @ 0.80/2.00 Load): -7.00/-7.31 -> +5.00/+4.00 deg",
         "ECM 44605 (Spark Decel vs. RPM vs. ECT at 800/1,000 RPM @ rows 60/100): 5.00 -> 10.00 deg"
+      ]
+    },
+    {
+      "revision": "v014",
+      "filename": "v014-evap-purge-disable.hpt",
+      "sha256": null,
+      "bytes": null,
+      "parent": "v013-decel-spark.hpt",
+      "rollback": "v013-decel-spark.hpt",
+      "status": "Build sheet ready; unbuilt and unvalidated. Parent/rollback: exact v013-decel-spark.hpt used for Drive-log-v003; filename/hash pending.",
+      "summary": "Disables EVAP Canister Purge Switch (ECM 45691) and Switch A (ECM 45692) on v013 to stop -16% to -55% phantom vapor fuel cuts causing rolling clutch-in lean-flameout stalls (PW 0.716-0.940 ms, AEM 18.01 AFR) in Drive-log-v003.",
+      "parameter_changes": [
+        "ECM 45691 (EVAP Canister Purge Switch): Enabled -> Disabled",
+        "ECM 45692 (EVAP Canister Purge Switch A): Enabled -> Disabled"
       ]
     }
   ],

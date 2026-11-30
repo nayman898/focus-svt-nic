@@ -31,5 +31,5 @@ This vehicle utilizes Ford's **Electronic Returnless Fuel System (ERFS)**. Do NO
 ## 3. Systematic Iteration & Traceability
 * **One Hypothesis per Revision:** Isolate changes (e.g. idle air vs. MAF low-flow vs. tip-in spark vs. VCT cam phasing).
 * **Catalog Every Tune:** Every candidate binary placed in `tunes/` must be registered in `tunes/revisions.json` with SHA-256 hash, parent revision, rationale, and specific parameter deltas.
-* **Native Datalog Preservation:** Always retain raw `.hpl` Scanner logs alongside `.csv` exports in `logs/`. Do not overwrite or discard original data.
+* **Native Datalog Preservation:** Always retain raw `.hpl` Scanner logs alongside `.csv` exports in `logs/`. Export every new `.hpl` directly to `logs/<basename>.csv` (gitignored per `.gitignore`) and keep it in `logs/` for local analysis and the 3D mapping tool — do not export to temp and delete. Do not overwrite or discard original data.
 * **IAT Logging:** Include Intake Air Temperature (PID 2127) at a 1.0-second interval to monitor post-compressor / intercooler charge temperatures without saturating the OBD polling bus.
