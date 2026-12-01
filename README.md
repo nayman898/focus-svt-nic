@@ -11,7 +11,7 @@
 
 ## Tune Build Sheets
 
-The latest review is [Drive-log-v004](docs/2026-11-29-drive-v004-review.md) on `v014`: EVAP lean flameouts are gone (`base PW/Load` `5.39`) and `AEM` + `O2 B1S1` agree (`14.5 AFR`), leaving a `-13% to -21%` rich MAF bias (`0.8–2.2 V`). The next ready-to-build trial is [v015 MAF curve trim](tunes/v015-maf-trim-README.md) (`ECM 12163` `0.38–2.60 V`).
+The latest review is [Drive-log-v005](docs/2026-11-30-drive-v005-review.md) on `v015`: `0` stalls, `±3.5%` driving MAF trims, and parked catches `949–982 RPM`, leaving two VTA-BOV rich-flood dips (`498`/`288 RPM`) at `6.2–7.5°` spark. The next ready-to-build trial is [v016 decel & anti-flood spark](tunes/v016-decel-anti-flood-spark-README.md) (`ECM 44583` `1,000 RPM` + `ECM 44605` `800–2,000 RPM`) from that exact `v015` file.
 
 Nic confirmed **`v006`** for the November 23 logs after the upstream O₂ replacement. Warm parked idle held near 950 RPM. The first light-throttle drive had three closed-throttle dips below 650 RPM. Nic subsequently confirmed the combined `v007` + `v008` edits for `Datalog-v019`; recovery remains unstable. Use that combined file as the parent and rollback for `v009`.
 

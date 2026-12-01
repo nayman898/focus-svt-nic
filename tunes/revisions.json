@@ -233,10 +233,24 @@
       "bytes": null,
       "parent": "v014-evap-purge-disable.hpt",
       "rollback": "v014-evap-purge-disable.hpt",
-      "status": "Build sheet ready; unbuilt and unvalidated. Parent/rollback: exact v014-evap-purge-disable.hpt used for Drive-log-v004; filename/hash pending.",
+      "status": "Logged in Drive-log-v005 (0 stalls, parked catches 982/949/953 RPM PASS, driving trims +-3.5% across 1.25-2.10 V, FPDC <= 32.7%, 2 VTA-BOV rich-flood dips 498/288 RPM at 6.2-7.5 deg); parent and rollback for v016; exact .hpt SHA-256 pending.",
       "summary": "Smoothly trims ECM 12163 (MAF Airflow vs. Voltage) by -6% to -18% across 0.38-2.60 V on v014 to remove the -13% to -21% rich bias causing -25% STFT and rolling clutch-in rich flooding, while leaving 2.80-4.80 V untouched.",
       "parameter_changes": [
         "ECM 12163 (MAF Airflow vs. Voltage, 0.38-2.60 V): -5.9% to -18.0% trim (2.80-4.80 V untouched)"
+      ]
+    },
+    {
+      "revision": "v016",
+      "filename": "v016-decel-anti-flood-spark.hpt",
+      "sha256": null,
+      "bytes": null,
+      "parent": "v015-maf-trim.hpt",
+      "rollback": "v015-maf-trim.hpt",
+      "status": "Build sheet ready; unbuilt and unvalidated. Parent/rollback: exact v015-maf-trim.hpt used for Drive-log-v005; filename/hash pending.",
+      "summary": "Raises 1,000 RPM high-load Borderline spark (ECM 44583) and 800/1,000/2,000 RPM Closed-Throttle Decel spark (ECM 44605) on v015 to carry combustion through VTA-BOV rich clouds (8.9-12.0 AFR) while leaving ECM 12163 and >= 1,850 RPM boost spark untouched.",
+      "parameter_changes": [
+        "ECM 44583 (Spark Borderline Knock vs. RPM vs. Load at 1,000 RPM @ 0.60/0.70/0.80/2.00 Load): 7.68/6.50/5.00/4.00 -> 12.00/11.00/10.00/9.00 deg",
+        "ECM 44605 (Spark Decel vs. RPM vs. ECT at 800/1,000/2,000 RPM @ rows 60/100): 10.00/10.00/5.00 -> 14.00/14.00/12.00 deg"
       ]
     }
   ],

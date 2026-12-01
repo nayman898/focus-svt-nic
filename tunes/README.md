@@ -4,11 +4,13 @@ All tune binaries (`.hpt`) and calibration documentation live here.
 
 ### Revision Guides
 
-- **Next Trial (`v015`):** [MAF Curve Trim Build Sheet](v015-maf-trim-README.md). Smoothly trims `ECM 12163` (`0.38–2.60 V`) by `-6% to -18%` on `v014` to remove the `-13% to -21%` rich bias and rolling clutch-in flooding (`2.80–4.80 V` untouched).
+- **Next Trial (`v016`):** [Low-RPM Decel & Anti-Flood Spark Build Sheet](v016-decel-anti-flood-spark-README.md). Raises `ECM 44583` (`1,000 RPM @ 0.60–2.00 Load -> 12/11/10/9°`) and `ECM 44605` (`800/1,000/2,000 RPM @ Rows 60/100 -> 14/14/12°`) on `v015` to carry combustion through VTA-BOV rich clouds (`8.9–12.0 AFR`) while keeping `ECM 12163` and `>= 1,850 RPM` boost spark untouched.
 
-- **Latest Logged (`v014`):** [EVAP Canister Purge Disable Build Sheet](v014-evap-purge-disable-README.md). Logged in `Drive-log-v004` (EVAP lean flameouts eliminated, `base PW/Load` `5.39`, `AEM`/`O2` aligned `14.5 AFR`, rich flooding on 2 rolling dips due to `-13% to -21%` MAF bias); parent and rollback for `v015`.
+- **Latest Logged (`v015`):** [MAF Curve Trim Build Sheet](v015-maf-trim-README.md). Logged in `Drive-log-v005` (`0` stalls, parked catches `982 / 949 / 953 RPM` PASS, driving MAF trims `±3.5%` across `1.25–2.10 V`, `FP Cmd DC <= 32.7%`, 2 VTA-BOV rich-flood dips `498`/`288 RPM` at `6.2–7.5°`); parent and rollback for `v016`.
 
-- **Latest Logged (`v013`):** [Low-RPM Decel & Anti-Stall Spark Build Sheet](v013-decel-spark-README.md). Logged in `Drive-log-v003` (`9.75°` median decel spark, zero `-7°` Borderline events, `FP Cmd DC <= 34.3%`, 2 rolling lean-flameout stalls at `PW = 0.716–0.940 ms`); parent and rollback for `v014`.
+- **Prior Logged (`v014`):** [EVAP Canister Purge Disable Build Sheet](v014-evap-purge-disable-README.md). Logged in `Drive-log-v004` (EVAP lean flameouts eliminated, `base PW/Load` `5.39`, `AEM`/`O2` aligned `14.5 AFR`, rich flooding on 2 rolling dips due to `-13% to -21%` MAF bias); parent and rollback for `v015`.
+
+- **Prior Logged (`v013`):** [Low-RPM Decel & Anti-Stall Spark Build Sheet](v013-decel-spark-README.md). Logged in `Drive-log-v003` (`9.75°` median decel spark, zero `-7°` Borderline events, `FP Cmd DC <= 34.3%`, 2 rolling lean-flameout stalls at `PW = 0.716–0.940 ms`); parent and rollback for `v014`.
 
 - **Prior Logged (`v012`):** [Low-Speed Dashpot Clip Build Sheet](v012-dashpot-clip-README.md). Logged in `Drive-log-v002` (`900 / 911 / 920 RPM` parked PASS, `36.1%` max driving `FP Cmd DC`, `637.8 s` `-7°` stall / `752.5 RPM` `5°` rolling dip); parent and rollback for `v013`.
 
