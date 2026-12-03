@@ -4,7 +4,9 @@ All tune binaries (`.hpt`) and calibration documentation live here.
 
 ### Revision Guides
 
-- **Next Trial (`v016`):** [Low-RPM Decel & Anti-Flood Spark Build Sheet](v016-decel-anti-flood-spark-README.md). Raises `ECM 44583` (`1,000 RPM @ 0.60–2.00 Load -> 12/11/10/9°`) and `ECM 44605` (`800/1,000/2,000 RPM @ Rows 60/100 -> 14/14/12°`) on `v015` to carry combustion through VTA-BOV rich clouds (`8.9–12.0 AFR`) while keeping `ECM 12163` and `>= 1,850 RPM` boost spark untouched.
+- **Next Trial (`v017`):** [MAF Mid/High Trim + Cold-Start Fix Build Sheet](v017-maf-mid-high-trim-README.md). Surgical 9-cell `ECM 12163` refinement (`1.10–1.50 V` up `+2.6% to +8.3%`, `2.40–3.00 V` down `-5.0% to -11.0%`) plus cold-start cranking/3k-surge fix (`ECM 44243` + `ECM 32742`) on `v016`.
+
+- **Latest Logged (`v016`):** [Low-RPM Decel & Anti-Flood Spark Build Sheet](v016-decel-anti-flood-spark-README.md). Logged in `Drive-log-v006` (`Closed Thr. Decel` `12–15°`, 1 VTA-BOV rich-flood stall at `491.7 s`, steady `STFT ±3%` at `0.8–1.1 V` & `1.5–2.2 V`, `+11–17%` lean pocket at `1.2–1.4 V`, `-3.8% to -10.6%` rich at `2.4–2.6 V`); parent and rollback for `v017`.
 
 - **Latest Logged (`v015`):** [MAF Curve Trim Build Sheet](v015-maf-trim-README.md). Logged in `Drive-log-v005` (`0` stalls, parked catches `982 / 949 / 953 RPM` PASS, driving MAF trims `±3.5%` across `1.25–2.10 V`, `FP Cmd DC <= 32.7%`, 2 VTA-BOV rich-flood dips `498`/`288 RPM` at `6.2–7.5°`); parent and rollback for `v016`.
 

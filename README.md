@@ -11,7 +11,7 @@
 
 ## Tune Build Sheets
 
-The latest review is [Drive-log-v005](docs/2026-11-30-drive-v005-review.md) on `v015`: `0` stalls, `±3.5%` driving MAF trims, and parked catches `949–982 RPM`, leaving two VTA-BOV rich-flood dips (`498`/`288 RPM`) at `6.2–7.5°` spark. The next ready-to-build trial is [v016 decel & anti-flood spark](tunes/v016-decel-anti-flood-spark-README.md) (`ECM 44583` `1,000 RPM` + `ECM 44605` `800–2,000 RPM`) from that exact `v015` file.
+The latest review is [Drive-log-v006](docs/2026-12-02-drive-v006-review.md) on `v016`: `Closed Thr. Decel` spark `12–15°`, `±3%` STFT across `0.8–1.1 V` & `1.5–2.2 V`, `+11–17%` lean pocket at `1.2–1.4 V`, and `-3.8% to -10.6%` rich at `2.4–2.6 V`. The next ready-to-build trial is [v017 MAF mid/high trim](tunes/v017-maf-mid-high-trim-README.md) (9 cells in `ECM 12163`).
 
 Nic confirmed **`v006`** for the November 23 logs after the upstream O₂ replacement. Warm parked idle held near 950 RPM. The first light-throttle drive had three closed-throttle dips below 650 RPM. Nic subsequently confirmed the combined `v007` + `v008` edits for `Datalog-v019`; recovery remains unstable. Use that combined file as the parent and rollback for `v009`.
 

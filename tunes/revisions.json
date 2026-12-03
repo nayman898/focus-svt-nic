@@ -246,11 +246,27 @@
       "bytes": null,
       "parent": "v015-maf-trim.hpt",
       "rollback": "v015-maf-trim.hpt",
-      "status": "Build sheet ready; unbuilt and unvalidated. Parent/rollback: exact v015-maf-trim.hpt used for Drive-log-v005; filename/hash pending.",
+      "status": "Logged in Drive-log-v006 (Closed Thr. Decel 12-15 deg, 1 VTA-BOV rich-flood stall at 491.7s, steady STFT +-3% at 0.8-1.1V & 1.5-2.2V, +11-17% lean pocket at 1.2-1.4V, -3.8% to -10.6% rich at 2.4-2.6V); parent and rollback for v017; exact .hpt SHA-256 pending.",
       "summary": "Raises 1,000 RPM high-load Borderline spark (ECM 44583) and 800/1,000/2,000 RPM Closed-Throttle Decel spark (ECM 44605) on v015 to carry combustion through VTA-BOV rich clouds (8.9-12.0 AFR) while leaving ECM 12163 and >= 1,850 RPM boost spark untouched.",
       "parameter_changes": [
         "ECM 44583 (Spark Borderline Knock vs. RPM vs. Load at 1,000 RPM @ 0.60/0.70/0.80/2.00 Load): 7.68/6.50/5.00/4.00 -> 12.00/11.00/10.00/9.00 deg",
         "ECM 44605 (Spark Decel vs. RPM vs. ECT at 800/1,000/2,000 RPM @ rows 60/100): 10.00/10.00/5.00 -> 14.00/14.00/12.00 deg"
+      ]
+    },
+    {
+      "revision": "v017",
+      "filename": "v017-maf-mid-high-trim.hpt",
+      "sha256": null,
+      "bytes": null,
+      "parent": "v016-decel-anti-flood-spark.hpt",
+      "rollback": "v016-decel-anti-flood-spark.hpt",
+      "status": "Build sheet ready; unbuilt and unvalidated. Parent/rollback: exact v016-decel-anti-flood-spark.hpt used for Drive-log-v006; filename/hash pending.",
+      "summary": "Surgical 9-cell ECM 12163 MAF refinement plus cold-start cranking/3k-surge fix (ECM 44243 + ECM 32742) on v016, leaving 0.00-1.00 V, 1.60-2.20 V, and 3.20-4.80 V untouched.",
+      "parameter_changes": [
+        "ECM 12163 (MAF Airflow vs. Voltage, 1.10-1.50 V): +2.6% to +8.3% (7.75-14.57 -> 7.95-15.10 lb/h)",
+        "ECM 12163 (MAF Airflow vs. Voltage, 2.40-3.00 V): -5.0% to -11.0% (46.55-95.51 -> 44.22-90.73 lb/h)",
+        "ECM 44243 (Idle Airflow Mult P/N vs. ECT vs. ERT at 50/75 F, ERT 2/30/72 s): 2.50/2.30/1.60 -> 1.55/1.45/1.45 and 2.30/2.10/1.90 -> 1.50/1.40/1.45",
+        "ECM 32742 (Fuel Base Startup Open Loop Lost Fuel at 60/90 F, ERT 0.0-2.0 s): 0.030/0.200/0.200/0.190 -> 0.120/0.120/0.110/0.100 and 0.030/0.150/0.180/0.140 -> 0.090/0.090/0.085/0.075"
       ]
     }
   ],
