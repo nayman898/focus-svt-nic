@@ -276,11 +276,24 @@
       "bytes": null,
       "parent": "v017-maf-mid-high-trim.hpt",
       "rollback": "v017-maf-mid-high-trim.hpt",
-      "status": "Build sheet ready; unbuilt and unvalidated. Parent/rollback: exact v017-maf-mid-high-trim.hpt used for Drive-log-v008; filename/hash pending.",
+      "status": "Logged in WOT-V001 (0.8-2.6 V CL MAF +-1.76%, 3 WOT pulls to 5,756 RPM / 4.00 V / 184.5 g/s, WOT 10.14-10.71 AFR rich, FRPS 31.8-33.2 psi at peak, FPDC unlogged); parent and rollback for v019; exact .hpt SHA-256 pending.",
       "summary": "Trims ECM 12163 (3.00-4.80 V) by -3.6% to -7.0% and sets ECM 44511 (39.1-68.4% TPS at >= 2,500 RPM) to 0.76 lambda (11.13 AFR) on v017 to bring WOT from 9.28-10.49 AFR to ~11.0-11.4 AFR and free up FPDM headroom.",
       "parameter_changes": [
         "ECM 12163 (MAF Airflow vs. Voltage, 3.00-4.80 V): -3.6% to -7.0% (90.73-337.71 -> 87.50-314.05 lb/h)",
         "ECM 44511 (Fuel Base vs. RPM vs. TPS, 39.1%-68.4% @ 2,500-7,400 RPM): 0.73-0.75 -> 0.76 lambda"
+      ]
+    },
+    {
+      "revision": "v019",
+      "filename": "v019-wot-maf-trim.hpt",
+      "sha256": null,
+      "bytes": null,
+      "parent": "v018-wot-boost-fuel.hpt",
+      "rollback": "v018-wot-boost-fuel.hpt",
+      "status": "Build sheet ready; unbuilt and unvalidated. Parent/rollback: exact v018-wot-boost-fuel.hpt used for WOT-V001; filename/hash pending.",
+      "summary": "Trims ECM 12163 (3.00-3.80 V only) by -3.4% to -7.0% on v018 to bring WOT from 10.14-10.71 AFR to ~10.8-11.5 AFR and relieve FRPS sag (31.8-33.2 psi), while leaving 0.00-2.80 V and 4.80 V untouched.",
+      "parameter_changes": [
+        "ECM 12163 (MAF Airflow vs. Voltage, 3.00/3.20/3.40/3.80 V): 87.50/105.50/124.10/167.25 -> 84.50/98.50/115.40/160.55 lb/h (-3.4% to -7.0%)"
       ]
     }
   ],

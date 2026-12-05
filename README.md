@@ -11,7 +11,7 @@
 
 ## Tune Build Sheets
 
-The latest review is [Drive-log-v008](docs/2026-12-04-drive-v008-review.md) on `v017`: cold start fixed (`1,440 → 1,680 RPM`), `0.8–2.7 V` MAF within `-3.7% to +4.9%`, and first WOT boost pull at `9.28–10.49 AFR` (`42.6%` FPDC). The next ready-to-build trial is [v018 WOT/boost fueling](tunes/v018-wot-boost-fuel-README.md) (`ECM 12163` `3.00–4.80 V` + `ECM 44511`).
+The latest review is [WOT-V001](docs/2026-12-05-wot-v001-review.md) on `v018`: `0.8–2.6 V` MAF within `±1.76%` and 3 WOT pulls to `5,756 RPM` / `4.00 V` at `10.14–10.71 AFR` (`FRPS` `31.8–33.2 psi`). The next ready-to-build trial is [v019 WOT MAF trim](tunes/v019-wot-maf-trim-README.md) (`ECM 12163` `3.00–3.80 V`).
 
 Nic confirmed **`v006`** for the November 23 logs after the upstream O₂ replacement. Warm parked idle held near 950 RPM. The first light-throttle drive had three closed-throttle dips below 650 RPM. Nic subsequently confirmed the combined `v007` + `v008` edits for `Datalog-v019`; recovery remains unstable. Use that combined file as the parent and rollback for `v009`.
 

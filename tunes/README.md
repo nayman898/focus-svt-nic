@@ -4,13 +4,15 @@ All tune binaries (`.hpt`) and calibration documentation live here.
 
 ### Revision Guides
 
-- **Next Trial (`v018`):** [WOT/Boost Fueling Build Sheet](v018-wot-boost-fuel-README.md). Trims `ECM 12163` (`3.00–4.80 V`) by `-3.6% to -7.0%` and sets `ECM 44511` (`39.1%–68.4%` TPS at `>= 2,500 RPM`) to `0.76 λ` on `v017` to bring WOT from `9.3–10.5 AFR` to `~11.0–11.4 AFR`.
+- **Next Trial (`v019`):** [WOT MAF Trim Build Sheet](v019-wot-maf-trim-README.md). Trims `ECM 12163` (`3.00–3.80 V` only) by `-3.4% to -7.0%` on `v018` to bring WOT from `10.14–10.71 AFR` to `~10.8–11.5 AFR` and relieve `FRPS` sag (`31.8–33.2 psi`).
 
-- **Latest Logged (`v017`):** [MAF Mid/High Trim + Cold-Start Fix Build Sheet](v017-maf-mid-high-trim-README.md). Logged in `Drive-log-v007` and `Drive-log-v008` (`82 °F` cold start fixed, `0.8–2.7 V` MAF within `-3.7% to +4.9%`, WOT `9.28–10.49 AFR` at `42.6%` FPDC); parent and rollback for `v018`.
+- **Latest Logged (`v018`):** [WOT/Boost Fueling Build Sheet](v018-wot-boost-fuel-README.md). Logged in `WOT-V001` (`0.8–2.6 V` CL MAF `±1.76%`, 3 WOT pulls to `5,756 RPM` / `4.00 V` / `184.5 g/s`, `10.14–10.71 AFR` rich across `3.0–4.0 V`, `FRPS` `31.8–33.2 psi` at peak, `FP Cmd DC` unlogged); parent and rollback for `v019`.
 
-- **Latest Logged (`v016`):** [Low-RPM Decel & Anti-Flood Spark Build Sheet](v016-decel-anti-flood-spark-README.md). Logged in `Drive-log-v006` (`Closed Thr. Decel` `12–15°`, 1 VTA-BOV rich-flood stall at `491.7 s`, steady `STFT ±3%` at `0.8–1.1 V` & `1.5–2.2 V`, `+11–17%` lean pocket at `1.2–1.4 V`, `-3.8% to -10.6%` rich at `2.4–2.6 V`); parent and rollback for `v017`.
+- **Prior Logged (`v017`):** [MAF Mid/High Trim + Cold-Start Fix Build Sheet](v017-maf-mid-high-trim-README.md). Logged in `Drive-log-v007` and `Drive-log-v008` (`82 °F` cold start fixed, `0.8–2.7 V` MAF within `-3.7% to +4.9%`, WOT `9.28–10.49 AFR` at `42.6%` FPDC); parent and rollback for `v018`.
 
-- **Latest Logged (`v015`):** [MAF Curve Trim Build Sheet](v015-maf-trim-README.md). Logged in `Drive-log-v005` (`0` stalls, parked catches `982 / 949 / 953 RPM` PASS, driving MAF trims `±3.5%` across `1.25–2.10 V`, `FP Cmd DC <= 32.7%`, 2 VTA-BOV rich-flood dips `498`/`288 RPM` at `6.2–7.5°`); parent and rollback for `v016`.
+- **Prior Logged (`v016`):** [Low-RPM Decel & Anti-Flood Spark Build Sheet](v016-decel-anti-flood-spark-README.md). Logged in `Drive-log-v006` (`Closed Thr. Decel` `12–15°`, 1 VTA-BOV rich-flood stall at `491.7 s`, steady `STFT ±3%` at `0.8–1.1 V` & `1.5–2.2 V`, `+11–17%` lean pocket at `1.2–1.4 V`, `-3.8% to -10.6%` rich at `2.4–2.6 V`); parent and rollback for `v017`.
+
+- **Prior Logged (`v015`):** [MAF Curve Trim Build Sheet](v015-maf-trim-README.md). Logged in `Drive-log-v005` (`0` stalls, parked catches `982 / 949 / 953 RPM` PASS, driving MAF trims `±3.5%` across `1.25–2.10 V`, `FP Cmd DC <= 32.7%`, 2 VTA-BOV rich-flood dips `498`/`288 RPM` at `6.2–7.5°`); parent and rollback for `v016`.
 
 - **Prior Logged (`v014`):** [EVAP Canister Purge Disable Build Sheet](v014-evap-purge-disable-README.md). Logged in `Drive-log-v004` (EVAP lean flameouts eliminated, `base PW/Load` `5.39`, `AEM`/`O2` aligned `14.5 AFR`, rich flooding on 2 rolling dips due to `-13% to -21%` MAF bias); parent and rollback for `v015`.
 
