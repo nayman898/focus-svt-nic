@@ -4,7 +4,9 @@ All tune binaries (`.hpt`) and calibration documentation live here.
 
 ### Revision Guides
 
-- **Next Trial (`v017`):** [MAF Mid/High Trim + Cold-Start Fix Build Sheet](v017-maf-mid-high-trim-README.md). Surgical 9-cell `ECM 12163` refinement (`1.10–1.50 V` up `+2.6% to +8.3%`, `2.40–3.00 V` down `-5.0% to -11.0%`) plus cold-start cranking/3k-surge fix (`ECM 44243` + `ECM 32742`) on `v016`.
+- **Next Trial (`v018`):** [WOT/Boost Fueling Build Sheet](v018-wot-boost-fuel-README.md). Trims `ECM 12163` (`3.00–4.80 V`) by `-3.6% to -7.0%` and sets `ECM 44511` (`39.1%–68.4%` TPS at `>= 2,500 RPM`) to `0.76 λ` on `v017` to bring WOT from `9.3–10.5 AFR` to `~11.0–11.4 AFR`.
+
+- **Latest Logged (`v017`):** [MAF Mid/High Trim + Cold-Start Fix Build Sheet](v017-maf-mid-high-trim-README.md). Logged in `Drive-log-v007` and `Drive-log-v008` (`82 °F` cold start fixed, `0.8–2.7 V` MAF within `-3.7% to +4.9%`, WOT `9.28–10.49 AFR` at `42.6%` FPDC); parent and rollback for `v018`.
 
 - **Latest Logged (`v016`):** [Low-RPM Decel & Anti-Flood Spark Build Sheet](v016-decel-anti-flood-spark-README.md). Logged in `Drive-log-v006` (`Closed Thr. Decel` `12–15°`, 1 VTA-BOV rich-flood stall at `491.7 s`, steady `STFT ±3%` at `0.8–1.1 V` & `1.5–2.2 V`, `+11–17%` lean pocket at `1.2–1.4 V`, `-3.8% to -10.6%` rich at `2.4–2.6 V`); parent and rollback for `v017`.
 

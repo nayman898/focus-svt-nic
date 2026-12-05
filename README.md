@@ -11,7 +11,7 @@
 
 ## Tune Build Sheets
 
-The latest review is [Drive-log-v006](docs/2026-12-02-drive-v006-review.md) on `v016`: `Closed Thr. Decel` spark `12–15°`, `±3%` STFT across `0.8–1.1 V` & `1.5–2.2 V`, `+11–17%` lean pocket at `1.2–1.4 V`, and `-3.8% to -10.6%` rich at `2.4–2.6 V`. The next ready-to-build trial is [v017 MAF mid/high trim](tunes/v017-maf-mid-high-trim-README.md) (9 cells in `ECM 12163`).
+The latest review is [Drive-log-v008](docs/2026-12-04-drive-v008-review.md) on `v017`: cold start fixed (`1,440 → 1,680 RPM`), `0.8–2.7 V` MAF within `-3.7% to +4.9%`, and first WOT boost pull at `9.28–10.49 AFR` (`42.6%` FPDC). The next ready-to-build trial is [v018 WOT/boost fueling](tunes/v018-wot-boost-fuel-README.md) (`ECM 12163` `3.00–4.80 V` + `ECM 44511`).
 
 Nic confirmed **`v006`** for the November 23 logs after the upstream O₂ replacement. Warm parked idle held near 950 RPM. The first light-throttle drive had three closed-throttle dips below 650 RPM. Nic subsequently confirmed the combined `v007` + `v008` edits for `Datalog-v019`; recovery remains unstable. Use that combined file as the parent and rollback for `v009`.
 
