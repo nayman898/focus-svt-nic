@@ -338,12 +338,26 @@
       "bytes": null,
       "parent": "v021-o2-temp-dfco-wot-maf.hpt",
       "rollback": "v021-o2-temp-dfco-wot-maf.hpt",
-      "status": "Build sheet ready; unbuilt and unvalidated. Parent/rollback: v021-o2-temp-dfco-wot-maf.hpt used for WOT-v004.",
+      "status": "Logged in WOT-v005 (WOT 2.8-4.02 V nailed at 10.92-11.45 AFR, FPDC max 44.8% < 45% ceiling, FRPS 35.2-39.3 psi, clean in-gear DFCO 5,358->3,048 RPM on Pull 1, 1.0-1.35 deg active knock retard at warm WOT 3,700-5,700 RPM / ECT 184-188 F, clutch-in stalls confirmed as draw-through MAF + VTA BOV venting); parent and rollback for v023; exact .hpt SHA-256 pending.",
       "summary": "Raises DFCO entry/exit RPM window (ECM 2290 1,800->3,000 RPM, ECM 2291 1,500->2,600 RPM) and minimum VSS (ECM 44491 18->25 mph) on v021 so DFCO restores fuel above 2,600 RPM on fast clutch-in drops.",
       "parameter_changes": [
         "ECM 2290 (Minimum RPM to Allow DFCO): 1,800 -> 3,000 RPM",
         "ECM 2291 (Maximum RPM to Disable DFCO): 1,500 -> 2,600 RPM",
         "ECM 44491 (Minimum VSS to Allow DFCO): 18.00 -> 25.00 mph"
+      ]
+    },
+    {
+      "revision": "v023",
+      "filename": "v023-wot-borderline-spark-trim.hpt",
+      "sha256": null,
+      "bytes": null,
+      "parent": "v022-dfco-rpm-exit.hpt",
+      "rollback": "v022-dfco-rpm-exit.hpt",
+      "status": "Build sheet ready; unbuilt and unvalidated. Parent/rollback: v022-dfco-rpm-exit.hpt used for WOT-v005.",
+      "summary": "Pulls -1.00 deg from ECM 44583 (Spark Borderline Knock vs. RPM vs. Load) in Load 0.80 and 2.00 across 3,250-7,200 RPM only on v022 to eliminate the 1.0-1.35 deg active knock retard seen at warm WOT (ECT 184-188 F).",
+      "parameter_changes": [
+        "ECM 44583 (Spark Borderline Knock vs. RPM vs. Load, Load 0.80 @ 3,250-7,200 RPM): 9.28/12.00 -> 8.25/11.00 deg (-1.00 deg)",
+        "ECM 44583 (Spark Borderline Knock vs. RPM vs. Load, Load 2.00 @ 3,250-7,200 RPM): 8.00/11.50/11.25/11.00/10.75 -> 7.00/10.50/10.25/10.00/9.75 deg (-1.00 deg)"
       ]
     }
   ],

@@ -4,7 +4,9 @@ All tune binaries (`.hpt`) and calibration documentation live here.
 
 ### Revision Guides
 
-- **Next Trial (`v022`):** [DFCO RPM Window Fix Build Sheet](v022-dfco-rpm-exit-README.md). Raises `ECM 2290` (`1,800 -> 3,000 RPM`), `ECM 2291` (`1,500 -> 2,600 RPM`), and `ECM 44491` (`18.00 -> 25.00 mph`) on `v021` so DFCO restores fuel with `> 1 s` buffer on fast clutch-in drops.
+- **Next Trial (`v023`):** [WOT Borderline Spark Safety Trim Build Sheet](v023-wot-borderline-spark-trim-README.md). Pulls `-1.00°` from `ECM 44583` (`Load 0.80` & `2.00`, `3,250–7,200 RPM` only) on `v022` to eliminate the `1.0–1.35°` active knock retard seen at warm WOT (`ECT 184–188 °F`).
+
+- **Latest Logged (`v022`):** [DFCO RPM Window Fix Build Sheet](v022-dfco-rpm-exit-README.md). Logged in `WOT-v005` (WOT `2.8–4.02 V` nailed at `10.92–11.45 AFR`, `FPDC max 44.8% < 45%`, `FRPS 35.2–39.3 psi`, clean in-gear DFCO on Pull 1, `1.0–1.35°` active knock retard at warm WOT, clutch-in stalls confirmed as draw-through MAF + VTA BOV venting); parent and rollback for `v023`.
 
 - **Latest Logged (`v021`):** [O2 Temp Control Disable + Upper WOT MAF Trim Build Sheet](v021-o2-temp-dfco-wot-maf-README.md). Logged in `WOT-v004` (`0.9–2.5 V` CL MAF `14.39–14.77 AFR`, WOT `2.8–4.09 V` nailed at `10.88–11.56 AFR` to `5,860 RPM` / `186.7 g/s`, `FRPS 34.3–39.2 psi`, `0` `Exhaust Temp Enrich`, clean in-gear DFCO on Pull 2, clutch-in DFCO stall on Pull 4); parent and rollback for `v022`.
 
