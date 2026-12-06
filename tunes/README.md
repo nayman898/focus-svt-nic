@@ -4,7 +4,9 @@ All tune binaries (`.hpt`) and calibration documentation live here.
 
 ### Revision Guides
 
-- **Next Trial (`v020`):** [Fast DFCO + Exhaust Temp Enrich Disable Build Sheet](v020-fast-dfco-anti-stall-README.md). Enables fast DFCO (`0.25 s` delay, `Load <= 2.00`, `1,800/1,500 RPM`, `18 mph`) and disables `ECM 44546 / 44550` on `v019` to eliminate post-WOT clutch-in VTA-BOV stalls while keeping `ECM 12163` and `ECM 44511` untouched.
+- **Next Trial (`v021`):** [O2 Temp Control Disable + Upper WOT MAF Trim Build Sheet](v021-o2-temp-dfco-wot-maf-README.md). Disables `ECM 44554` (`O2 Temp Control`) to unblock `v020` fast DFCO on post-WOT lift and trims `ECM 12163` at `3.80 V` (`-5.0%`) and `4.80 V` (`-7.0%`) to keep upper WOT near `11.2–11.5 AFR` and `FPDC < 45%`.
+
+- **Latest Logged (`v020`):** [Fast DFCO + Exhaust Temp Enrich Disable Build Sheet](v020-fast-dfco-anti-stall-README.md). Logged in `WOT-v003` (`0.9–2.6 V` CL MAF `-0.61% to +3.80%`, WOT `3.0–4.0 V` `11.57–10.79 AFR`, `FPDC` `45.3–46.8%` at `5,538–5,919 RPM`, `Exhaust Temp Enrich` via `ECM 44554` blocked fast DFCO and caused 1 rolling stall at `368.4 s`); parent and rollback for `v021`.
 
 - **Latest Logged (`v019`):** [WOT MAF Trim Build Sheet](v019-wot-maf-trim-README.md). Logged in `WOT-v002` (`0.8–2.6 V` CL MAF `-0.29% to +2.55%`, WOT `2.8–4.4 V` nailed at `10.68–11.03 AFR` to `6,873 RPM` / `4.32 V` / `230.6 g/s`, stock pump maxed at `47.5–48.0%` FPDC above `5,900 RPM`, 4 post-WOT clutch-in stalls); parent and rollback for `v020`.
 

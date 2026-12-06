@@ -11,7 +11,7 @@
 
 ## Tune Build Sheets
 
-The latest review is [WOT-v002](docs/2026-12-05-wot-v002-review.md) on `v019`: `0.8–2.6 V` CL MAF within `-0.29% to +2.55%`, WOT `2.8–4.4 V` nailed at `10.68–11.03 AFR` to `6,873 RPM` / `230.6 g/s`, stock 190 LPH pump maxed at `47.5–48.0%` FPDC above `5,900 RPM`, and 4 post-WOT VTA-BOV clutch-in stalls. The next ready-to-build trial is [v020 Fast DFCO anti-stall](tunes/v020-fast-dfco-anti-stall-README.md).
+The latest review is [WOT-v003](docs/2026-12-05-wot-v003-review.md) on `v020`: `0.9–2.6 V` CL MAF within `-0.61% to +3.80%`, WOT `3.0–4.0 V` at `11.57–10.79 AFR`, `FP Cmd DC` `45.3–46.8%` at `5,538–5,919 RPM`, and `Exhaust Temp Enrich` (`ECM 44554`) blocking fast DFCO on post-WOT lift. The next ready-to-build trial is [v021 O2 Temp Control disable + upper WOT MAF trim](tunes/v021-o2-temp-dfco-wot-maf-README.md).
 
 Nic confirmed **`v006`** for the November 23 logs after the upstream O₂ replacement. Warm parked idle held near 950 RPM. The first light-throttle drive had three closed-throttle dips below 650 RPM. Nic subsequently confirmed the combined `v007` + `v008` edits for `Datalog-v019`; recovery remains unstable. Use that combined file as the parent and rollback for `v009`.
 
