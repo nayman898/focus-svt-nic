@@ -290,10 +290,30 @@
       "bytes": null,
       "parent": "v018-wot-boost-fuel.hpt",
       "rollback": "v018-wot-boost-fuel.hpt",
-      "status": "Build sheet ready; unbuilt and unvalidated. Parent/rollback: exact v018-wot-boost-fuel.hpt used for WOT-V001; filename/hash pending.",
+      "status": "Logged in WOT-v002 (0.8-2.6 V CL MAF -0.29% to +2.55%, WOT 2.8-4.4 V nailed at 10.68-11.03 AFR to 6,873 RPM / 4.32 V / 230.6 g/s, stock pump hit 45.0% FPDC at 5,904 RPM and pegged 47.5-48.0% at 6,553-6,873 RPM / FRPS 31.2-31.6 psi, 4 post-WOT clutch-in VTA-BOV stalls); parent and rollback for v020; exact .hpt SHA-256 pending.",
       "summary": "Trims ECM 12163 (3.00-3.80 V only) by -3.4% to -7.0% on v018 to bring WOT from 10.14-10.71 AFR to ~10.8-11.5 AFR and relieve FRPS sag (31.8-33.2 psi), while leaving 0.00-2.80 V and 4.80 V untouched.",
       "parameter_changes": [
         "ECM 12163 (MAF Airflow vs. Voltage, 3.00/3.20/3.40/3.80 V): 87.50/105.50/124.10/167.25 -> 84.50/98.50/115.40/160.55 lb/h (-3.4% to -7.0%)"
+      ]
+    },
+    {
+      "revision": "v020",
+      "filename": "v020-fast-dfco-anti-stall.hpt",
+      "sha256": null,
+      "bytes": null,
+      "parent": "v019-wot-maf-trim.hpt",
+      "rollback": "v019-wot-maf-trim.hpt",
+      "status": "Build sheet ready; unbuilt and unvalidated. Parent/rollback: exact v019-wot-maf-trim.hpt used for WOT-v002; filename/hash pending.",
+      "summary": "Enables fast DFCO (0.25 s delay, Load <= 2.00, 1,800/1,500 RPM, 18 mph) and disables modeled Exhaust Temp Enrich (ECM 44546/44550) on v019 to eliminate post-WOT clutch-in VTA-BOV stalls while leaving ECM 12163 and ECM 44511 untouched.",
+      "parameter_changes": [
+        "ECM 44496 (DFCO Closed Throttle Delay): 3.00 -> 0.25 s",
+        "ECM 44497 (DFCO Closed Throttle Delay Extended): 20.00 -> 1.00 s",
+        "ECM 12156 (Maximum Load to Disable DFCO): 1.00 -> 2.00",
+        "ECM 44491 (Minimum VSS to Allow DFCO): 35.00 -> 18.00 mph",
+        "ECM 2290 (Minimum RPM to Allow DFCO): 1,200 -> 1,800 RPM",
+        "ECM 2291 (Maximum RPM to Disable DFCO): 1,100 -> 1,500 RPM",
+        "ECM 44546 (Catalyst Temperature Control): Enabled -> Disabled",
+        "ECM 44550 (Flange Temp Control): Enabled -> Disabled"
       ]
     }
   ],

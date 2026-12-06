@@ -4,9 +4,11 @@ All tune binaries (`.hpt`) and calibration documentation live here.
 
 ### Revision Guides
 
-- **Next Trial (`v019`):** [WOT MAF Trim Build Sheet](v019-wot-maf-trim-README.md). Trims `ECM 12163` (`3.00–3.80 V` only) by `-3.4% to -7.0%` on `v018` to bring WOT from `10.14–10.71 AFR` to `~10.8–11.5 AFR` and relieve `FRPS` sag (`31.8–33.2 psi`).
+- **Next Trial (`v020`):** [Fast DFCO + Exhaust Temp Enrich Disable Build Sheet](v020-fast-dfco-anti-stall-README.md). Enables fast DFCO (`0.25 s` delay, `Load <= 2.00`, `1,800/1,500 RPM`, `18 mph`) and disables `ECM 44546 / 44550` on `v019` to eliminate post-WOT clutch-in VTA-BOV stalls while keeping `ECM 12163` and `ECM 44511` untouched.
 
-- **Latest Logged (`v018`):** [WOT/Boost Fueling Build Sheet](v018-wot-boost-fuel-README.md). Logged in `WOT-V001` (`0.8–2.6 V` CL MAF `±1.76%`, 3 WOT pulls to `5,756 RPM` / `4.00 V` / `184.5 g/s`, `10.14–10.71 AFR` rich across `3.0–4.0 V`, `FRPS` `31.8–33.2 psi` at peak, `FP Cmd DC` unlogged); parent and rollback for `v019`.
+- **Latest Logged (`v019`):** [WOT MAF Trim Build Sheet](v019-wot-maf-trim-README.md). Logged in `WOT-v002` (`0.8–2.6 V` CL MAF `-0.29% to +2.55%`, WOT `2.8–4.4 V` nailed at `10.68–11.03 AFR` to `6,873 RPM` / `4.32 V` / `230.6 g/s`, stock pump maxed at `47.5–48.0%` FPDC above `5,900 RPM`, 4 post-WOT clutch-in stalls); parent and rollback for `v020`.
+
+- **Prior Logged (`v018`):** [WOT/Boost Fueling Build Sheet](v018-wot-boost-fuel-README.md). Logged in `WOT-V001` (`0.8–2.6 V` CL MAF `±1.76%`, 3 WOT pulls to `5,756 RPM` / `4.00 V` / `184.5 g/s`, `10.14–10.71 AFR` rich across `3.0–4.0 V`, `FRPS` `31.8–33.2 psi` at peak, `FP Cmd DC` unlogged); parent and rollback for `v019`.
 
 - **Prior Logged (`v017`):** [MAF Mid/High Trim + Cold-Start Fix Build Sheet](v017-maf-mid-high-trim-README.md). Logged in `Drive-log-v007` and `Drive-log-v008` (`82 °F` cold start fixed, `0.8–2.7 V` MAF within `-3.7% to +4.9%`, WOT `9.28–10.49 AFR` at `42.6%` FPDC); parent and rollback for `v018`.
 
