@@ -353,7 +353,7 @@
       "bytes": null,
       "parent": "v022-dfco-rpm-exit.hpt",
       "rollback": "v022-dfco-rpm-exit.hpt",
-      "status": "Validated in tunes/WOT-v006.hpl — FINAL street tune for current stock-pump + VTA-BOV hardware (CL MAF 0.8-2.5 V 14.49-14.70 AFR, WOT 3.0-4.16 V 10.98-11.47 AFR, FRPS >= 34.5 psi, clean in-gear DFCO on Pull 2, safe 9.0-10.2 deg actual WOT spark with single -1.0 deg knock-sensor step, stock pump hits 45% FPDC at ~5,550 RPM in 74-76 F air); exact .hpt SHA-256 pending.",
+      "status": "Validated in tunes/WOT-v006.hpl and hot-soak validated in logs/WOT-v007.hpl — FINAL street tune for current stock-pump + VTA-BOV hardware (WOT-v006: CL 14.49-14.70 AFR, WOT 10.98-11.47 AFR, FRPS >= 34.5 psi; WOT-v007 hot-soak 120 F IAT / 196 F ECT: STFT -4.35% to +2.07%, WOT 10.6-11.65 AFR, FPDC 43.3% med / 45.4% peak, 2 clean in-gear DFCO events); exact .hpt SHA-256 pending.",
       "summary": "Pulls -1.00 deg from ECM 44583 (Spark Borderline Knock vs. RPM vs. Load) in Load 0.80 and 2.00 across 3,250-7,200 RPM only on v022 to eliminate the 1.0-1.35 deg active knock retard seen at warm WOT (ECT 184-188 F).",
       "parameter_changes": [
         "ECM 44583 (Spark Borderline Knock vs. RPM vs. Load, Load 0.80 @ 3,250-7,200 RPM): 9.28/12.00 -> 8.25/11.00 deg (-1.00 deg)",

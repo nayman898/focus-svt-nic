@@ -11,7 +11,7 @@
 
 ## Tune Build Sheets
 
-The latest review is [WOT-v006](docs/2026-12-06-wot-v006-review.md) on `v023`, which signs off **[v023 WOT borderline spark safety trim](tunes/v023-wot-borderline-spark-trim-README.md)** as the **final street tune for the current hardware** (`CL MAF 0.8–2.5 V` `14.49–14.70 AFR`, `WOT 3.0–4.16 V` `10.98–11.47 AFR`, `FRPS >= 34.5 psi`, clean in-gear DFCO, safe `9.0–10.2°` actual WOT spark). Enforce a `<= 5,500–5,600 RPM` shift cap in cool `< 80 °F` weather (`<= 5,800 RPM` warm) until the in-tank fuel pump is upgraded.
+The latest review is [WOT-v007](docs/2026-12-07-wot-v007-review.md) (hot-soak validation of **[v023](tunes/v023-wot-borderline-spark-trim-README.md)** at `120 °F IAT / 196 °F ECT`: `STFT -4.35% to +2.07%`, `WOT 10.6–11.65 AFR`, `FPDC 43.3%` med, 2 clean in-gear DFCO events), confirming `v023` as the **final street tune for the current hardware** with no `v024` needed. Enforce a `<= 5,500–5,600 RPM` shift cap in cool `< 80 °F` weather (`<= 5,800 RPM` warm) until the in-tank fuel pump is upgraded.
 
 Nic confirmed **`v006`** for the November 23 logs after the upstream O₂ replacement. Warm parked idle held near 950 RPM. The first light-throttle drive had three closed-throttle dips below 650 RPM. Nic subsequently confirmed the combined `v007` + `v008` edits for `Datalog-v019`; recovery remains unstable. Use that combined file as the parent and rollback for `v009`.
 
