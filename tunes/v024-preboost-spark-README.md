@@ -21,8 +21,20 @@
 
 **Leave 100% Untouched:** `1,000 RPM` (`10.00°`), `5,000–7,200 RPM` (`11.00°`), ALL `Load 0.10–0.70`, ALL `Load 2.00`, `ECM 12163` (MAF), `ECM 44511` (Fuel Base), `v022` DFCO, `ECM 44554 = Disabled`, VCT, and ERFS.
 
-## 2. Pre-Flash & Verification Checklist
-- Run **Compare** against `v023-wot-borderline-spark-trim.hpt`: confirm **ONLY** those 4 cells in `ECM 44583` differ.
+## 2. Edit 2 — B1S2 / Catalyst CEL Delete (`ECM 50`)
+
+- **Navigator Path:** `Engine Diagnostics / DTCs / List / Master DTC List` (`ECM 50`)
+- **Set to `No Error Reported`:**
+  - **`P0420`** (`Catalyst System Efficiency Below Threshold (Bank 1)`): `MIL Light` -> **`No Error Reported`**
+  - **`P1137`** (`Lack Of HO2S12 Switches - Sensor Indicates Lean`): `No MIL Light` -> **`No Error Reported`**
+  - **`P1138`** (`Lack Of HO2S12 Switches - Sensor Indicates Rich`): `No MIL Light` -> **`No Error Reported`**
+- **Verify already `No Error Reported` (set if not):**
+  - **`P0136`** (`O2 Circuit (Bank 1, Sensor 2)`)
+  - **`P0141`** (`O2 Heater Circuit (Bank 1, Sensor 2)`)
+- **Do NOT touch upstream B1S1 safety DTCs:** `P0132`, `P0133`, `P0135`, `P1130`, `P1131`, `P1132` must stay **`MIL Light`**.
+
+## 3. Pre-Flash & Verification Checklist
+- Run **Compare** against `v023-wot-borderline-spark-trim.hpt`: confirm **ONLY** the 4 cells in `ECM 44583` and the `ECM 50` B1S2/P0420 DTC rows differ.
 - Owner performs ECU flash with battery **`> 12.4 V`**.
 - Confirm **`RPM` (`2135`)**, **`Timing Advance` (`2500`)**, **`Borderline Knock` (`19074`)**, **`FP Cmd DC` (`6506`)**, and **`AEM`** are active in VCM Scanner.
 

@@ -368,9 +368,10 @@
       "parent": "v023-wot-borderline-spark-trim.hpt",
       "rollback": "v023-wot-borderline-spark-trim.hpt",
       "status": "Build sheet ready; unbuilt and unvalidated. Parent/rollback: v023-wot-borderline-spark-trim.hpt.",
-      "summary": "Restores pre-boost spark in ECM 44583 (Load 0.80 @ 1,850-3,250 RPM) on v023 to eliminate the 12-15 deg timing cliff during throttle roll-in while keeping all boost cells (5,000-7,200 RPM and Load 2.00) untouched.",
+      "summary": "Restores pre-boost spark in ECM 44583 (Load 0.80 @ 1,850-3,250 RPM) and disables B1S2/catalyst CEL DTCs in ECM 50 on v023 while keeping all boost cells (5,000-7,200 RPM and Load 2.00) untouched.",
       "parameter_changes": [
-        "ECM 44583 (Spark Borderline Knock vs. RPM vs. Load, Load 0.80 @ 1,850/2,450/2,800/3,250 RPM): 2.00/6.73/9.28/8.25 -> 11.00/14.50/16.00/14.50 deg"
+        "ECM 44583 (Spark Borderline Knock vs. RPM vs. Load, Load 0.80 @ 1,850/2,450/2,800/3,250 RPM): 2.00/6.73/9.28/8.25 -> 11.00/14.50/16.00/14.50 deg",
+        "ECM 50 (Master DTC List): P0420/P1137/P1138 (and verify P0136/P0141) -> No Error Reported (B1S2/catalyst CEL delete)"
       ]
     }
   ],
