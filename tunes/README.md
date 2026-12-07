@@ -4,6 +4,8 @@ All tune binaries (`.hpt`) and calibration documentation live here.
 
 ### Revision Guides
 
+- **Next Trial (`v024`):** [Pre-Boost Spark Restoration Build Sheet](v024-preboost-spark-README.md). Raises `ECM 44583` `Load 0.80` at `1,850–3,250 RPM` (`2.00/6.73/9.28/8.25° -> 11.00/14.50/16.00/14.50°`) on `v023` to restore off-boost torque while leaving all boost cells untouched.
+
 - **Current Final Street Tune (`v023` — Validated):** [WOT Borderline Spark Safety Trim Build Sheet](v023-wot-borderline-spark-trim-README.md). Validated in `tunes/WOT-v006.hpl` (`CL MAF 0.8–2.5 V` `14.49–14.70 AFR`, `WOT 3.0–4.16 V` `10.98–11.47 AFR`, `FRPS >= 34.5 psi`, clean in-gear DFCO, safe `9.0–10.2°` actual WOT spark) and hot-soak validated in `logs/WOT-v007.hpl` (`120 °F IAT / 196 °F ECT`, `STFT -4.35% to +2.07%`, `WOT 10.6–11.65 AFR`, `FPDC 43.3%` med). Complete for current hardware; enforce `<= 5,500–5,600 RPM` shift cap in cool `< 80 °F` weather (`<= 5,800 RPM` warm) until fuel pump upgrade, and stay in gear `2–3 s` on WOT lift until VTA BOV is converted to recirculating BPV / blow-through MAF.
 
 - **Latest Logged (`v022`):** [DFCO RPM Window Fix Build Sheet](v022-dfco-rpm-exit-README.md). Logged in `WOT-v005` (WOT `2.8–4.02 V` nailed at `10.92–11.45 AFR`, `FPDC max 44.8% < 45%`, `FRPS 35.2–39.3 psi`, clean in-gear DFCO on Pull 1, `1.0–1.35°` active knock retard at warm WOT, clutch-in stalls confirmed as draw-through MAF + VTA BOV venting); parent and rollback for `v023`.

@@ -359,6 +359,19 @@
         "ECM 44583 (Spark Borderline Knock vs. RPM vs. Load, Load 0.80 @ 3,250-7,200 RPM): 9.28/12.00 -> 8.25/11.00 deg (-1.00 deg)",
         "ECM 44583 (Spark Borderline Knock vs. RPM vs. Load, Load 2.00 @ 3,250-7,200 RPM): 8.00/11.50/11.25/11.00/10.75 -> 7.00/10.50/10.25/10.00/9.75 deg (-1.00 deg)"
       ]
+    },
+    {
+      "revision": "v024",
+      "filename": "v024-preboost-spark.hpt",
+      "sha256": null,
+      "bytes": null,
+      "parent": "v023-wot-borderline-spark-trim.hpt",
+      "rollback": "v023-wot-borderline-spark-trim.hpt",
+      "status": "Build sheet ready; unbuilt and unvalidated. Parent/rollback: v023-wot-borderline-spark-trim.hpt.",
+      "summary": "Restores pre-boost spark in ECM 44583 (Load 0.80 @ 1,850-3,250 RPM) on v023 to eliminate the 12-15 deg timing cliff during throttle roll-in while keeping all boost cells (5,000-7,200 RPM and Load 2.00) untouched.",
+      "parameter_changes": [
+        "ECM 44583 (Spark Borderline Knock vs. RPM vs. Load, Load 0.80 @ 1,850/2,450/2,800/3,250 RPM): 2.00/6.73/9.28/8.25 -> 11.00/14.50/16.00/14.50 deg"
+      ]
     }
   ],
   "reference_files": [
