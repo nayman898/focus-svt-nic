@@ -382,10 +382,11 @@
       "parent": "v024-preboost-spark.hpt",
       "rollback": "v024-preboost-spark.hpt",
       "status": "Build sheet ready; unbuilt and unvalidated. Parent/rollback: v024-preboost-spark.hpt used for WOT-v008.",
-      "summary": "Enriches ECM 12163 at 3.80 V (+4.0%, 152.50->158.60 lb/h) and 4.80 V (+5.0%, 292.00->306.60 lb/h) on v024 to pull upper WOT safely back into ~11.2-11.5 AFR amid stock 190 LPH FRPS sag (31.6-32.9 psi).",
+      "summary": "Enriches ECM 12163 at 3.80 V (+4.0%, 152.50->158.60 lb/h) and 4.80 V (+5.0%, 292.00->306.60 lb/h) and optimizes ECM 44412 (off-boost VCT) on v024 to pull upper WOT safely back into ~11.2-11.5 AFR amid stock-pump FRPS sag while improving low-end torque without light-cruise EGR or boost reversion.",
       "parameter_changes": [
         "ECM 12163 (MAF Airflow vs. Voltage, 3.80 V): 152.50 -> 158.60 lb/h (+4.0%)",
-        "ECM 12163 (MAF Airflow vs. Voltage, 4.80 V): 292.00 -> 306.60 lb/h (+5.0%)"
+        "ECM 12163 (MAF Airflow vs. Voltage, 4.80 V): 292.00 -> 306.60 lb/h (+5.0%)",
+        "ECM 44412 (VCT Angle vs. RPM vs. Load): reduced light-cruise EGR (Load 0.10-0.30 to 0..-15 deg), increased pre-boost advance (Load 0.40-0.80 @ 2,000-3,500 RPM to -26..-38 deg & -10 deg @ 4,500 RPM Load 0.50-0.70), locked 0.00 deg in boost (>= 4,500 RPM Load >= 0.80)"
       ]
     }
   ],

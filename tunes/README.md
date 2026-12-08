@@ -4,7 +4,7 @@ All tune binaries (`.hpt`) and calibration documentation live here.
 
 ### Revision Guides
 
-- **Next Trial (`v025`):** [Upper WOT Fuel Safety Enrich Build Sheet](v025-upper-wot-fuel-safety-README.md). Enriches `ECM 12163` at `3.80 V` (`+4.0%`, `152.50 -> 158.60 lb/h`) and `4.80 V` (`+5.0%`, `292.00 -> 306.60 lb/h`) on `v024` to pull `3.8–4.2 V` back into `~11.2–11.5 AFR` amid stock-pump `FRPS` sag (`31.6–32.9 psi`).
+- **Next Trial (`v025`):** [Upper WOT Fuel Safety Enrich + Off-Boost VCT Build Sheet](v025-upper-wot-fuel-safety-README.md). Enriches `ECM 12163` at `3.80 V` (`+4.0%`, `152.50 -> 158.60 lb/h`) and `4.80 V` (`+5.0%`, `292.00 -> 306.60 lb/h`) and optimizes `ECM 44412` (off-boost VCT) on `v024` to pull `3.8–4.2 V` back into `~11.2–11.5 AFR` amid stock-pump `FRPS` sag (`31.6–32.9 psi`) while improving low-end torque without cruise EGR.
 
 - **Latest Logged (`v024`):** [Pre-Boost Spark Restoration Build Sheet](v024-preboost-spark-README.md). Logged in `logs/WOT-v008.hpl` (pre-boost spark `14.0–18.5°` passed with `0` KR and boost `Blk - Spk <= 1.42°`, but `FRPS` sagged to `31.6–32.9 psi` above `5,100 RPM`, leaning `3.8–4.2 V` to `11.75–12.36 AFR`); parent and rollback for `v025`.
 
