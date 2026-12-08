@@ -367,11 +367,25 @@
       "bytes": null,
       "parent": "v023-wot-borderline-spark-trim.hpt",
       "rollback": "v023-wot-borderline-spark-trim.hpt",
-      "status": "Build sheet ready; unbuilt and unvalidated. Parent/rollback: v023-wot-borderline-spark-trim.hpt.",
+      "status": "Logged in logs/WOT-v008.hpl (pre-boost spark 14.0-18.5 deg passed with 0 KR and max boost Blk-Spk <= 1.42 deg, but FRPS sagged to 31.6-32.9 psi above 5,100 RPM leaning 3.8-4.2 V to 11.75-12.36 AFR); parent and rollback for v025; exact .hpt SHA-256 pending.",
       "summary": "Restores pre-boost spark in ECM 44583 (Load 0.80 @ 1,850-3,250 RPM) and disables B1S2/catalyst CEL DTCs in ECM 50 on v023 while keeping all boost cells (5,000-7,200 RPM and Load 2.00) untouched.",
       "parameter_changes": [
         "ECM 44583 (Spark Borderline Knock vs. RPM vs. Load, Load 0.80 @ 1,850/2,450/2,800/3,250 RPM): 2.00/6.73/9.28/8.25 -> 11.00/14.50/16.00/14.50 deg",
         "ECM 50 (Master DTC List): P0420/P1137/P1138 (and verify P0136/P0141) -> No Error Reported (B1S2/catalyst CEL delete)"
+      ]
+    },
+    {
+      "revision": "v025",
+      "filename": "v025-upper-wot-fuel-safety.hpt",
+      "sha256": null,
+      "bytes": null,
+      "parent": "v024-preboost-spark.hpt",
+      "rollback": "v024-preboost-spark.hpt",
+      "status": "Build sheet ready; unbuilt and unvalidated. Parent/rollback: v024-preboost-spark.hpt used for WOT-v008.",
+      "summary": "Enriches ECM 12163 at 3.80 V (+4.0%, 152.50->158.60 lb/h) and 4.80 V (+5.0%, 292.00->306.60 lb/h) on v024 to pull upper WOT safely back into ~11.2-11.5 AFR amid stock 190 LPH FRPS sag (31.6-32.9 psi).",
+      "parameter_changes": [
+        "ECM 12163 (MAF Airflow vs. Voltage, 3.80 V): 152.50 -> 158.60 lb/h (+4.0%)",
+        "ECM 12163 (MAF Airflow vs. Voltage, 4.80 V): 292.00 -> 306.60 lb/h (+5.0%)"
       ]
     }
   ],
