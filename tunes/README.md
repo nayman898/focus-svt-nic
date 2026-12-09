@@ -4,9 +4,11 @@ All tune binaries (`.hpt`) and calibration documentation live here.
 
 ### Revision Guides
 
-- **Next Trial (`v026`):** [Boost Fuel Ramp + Anti-Shuffle Fix Build Sheet](v026-boost-ramp-antishuffle-README.md). Raises `ECM 44504` (`0.10 -> 0.60`), disables `ECM 44771`, sets `ECM 44776` Row 14 to `1.000`, and raises `ECM 44607` (`775 -> 7,500 RPM`) on `v025` to eliminate `2.0–2.4 s` boost OL fuel ramp lag and `10 Hz` anti-shuffle spark chop.
+- **Next Trial (`v027` — Final Hardware Polish):** [Post-WOT Decel Spark + Extended DFCO Delay Polish Build Sheet](v027-decel-spark-dfco-polish-README.md). Lowers `ECM 44497` (`1.00 -> 0.25 s`) and raises `ECM 44605` `Row 60 & 100` (`2,000/3,000 RPM` -> `13.00/14.00°`) on `v026` for instant post-WOT `Injector Cut` and smooth `2,500–3,400 RPM` decel spark.
 
-- **Latest Logged (`v025`):** [Upper WOT Fuel Safety Enrich + Off-Boost VCT Build Sheet](v025-upper-wot-fuel-safety-README.md). Logged in `logs/WOT-v009.hpl` (`3.8–4.2 V` WOT fixed at `10.97 AFR`, `FRPS >= 34.1 psi`, `Blk - Spk <= 1.25°`, `STFT -1.66% to +1.33%`, uncovered `2.0–2.4 s` OL fuel ramp lag and `72` `Torque Control` spark-chop events); parent and rollback for `v026`.
+- **Latest Logged (`v026` — Validated):** [Boost Fuel Ramp + Anti-Shuffle Fix Build Sheet](v026-boost-ramp-antishuffle-README.md). Logged in `logs/WOT-v010.hpl` (`0` boost lean ticks `> 11.8 AFR`, `0.50 s` OL ramp, `0` driving/WOT `Torque Control` chop, WOT `10.71–11.10 AFR`, `FRPS 33.6–35.5 psi`, `FPDC 45.1–45.5%` at `5,600 RPM`); parent and rollback for `v027`.
+
+- **Prior Logged (`v025`):** [Upper WOT Fuel Safety Enrich + Off-Boost VCT Build Sheet](v025-upper-wot-fuel-safety-README.md). Logged in `logs/WOT-v009.hpl` (`3.8–4.2 V` WOT fixed at `10.97 AFR`, `FRPS >= 34.1 psi`, `Blk - Spk <= 1.25°`, `STFT -1.66% to +1.33%`, uncovered `2.0–2.4 s` OL fuel ramp lag and `72` `Torque Control` spark-chop events); parent and rollback for `v026`.
 
 - **Prior Logged (`v024`):** [Pre-Boost Spark Restoration Build Sheet](v024-preboost-spark-README.md). Logged in `logs/WOT-v008.hpl` (pre-boost spark `14.0–18.5°` passed with `0` KR and boost `Blk - Spk <= 1.42°`, but `FRPS` sagged to `31.6–32.9 psi` above `5,100 RPM`, leaning `3.8–4.2 V` to `11.75–12.36 AFR`); parent and rollback for `v025`.
 

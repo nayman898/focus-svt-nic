@@ -396,13 +396,27 @@
       "bytes": null,
       "parent": "v025-upper-wot-fuel-safety.hpt",
       "rollback": "v025-upper-wot-fuel-safety.hpt",
-      "status": "Build sheet ready; unbuilt and unvalidated. Parent/rollback: v025-upper-wot-fuel-safety.hpt used for WOT-v009.",
+      "status": "Logged in logs/WOT-v010.hpl (0 boost lean ticks > 11.8 AFR, 0.50 s OL ramp, 0 driving/WOT Torque Control chop, WOT 10.71-11.10 AFR, FRPS 33.6-35.5 psi, FPDC 45.1-45.5% at 5,600 RPM); parent and rollback for v027; exact .hpt SHA-256 pending.",
       "summary": "Speeds up Open Loop Delay Blending Ramp (ECM 44504) and disables anti-shuffle/tip-in Torque Control spark chop (ECM 44771, 44776 Row 14, 44607) on v025 to eliminate 2.0-2.4 s boost OL fuel ramp lag and 10 Hz post-shift spark cuts.",
       "parameter_changes": [
         "ECM 44504 (Open Loop Delay Blending Ramp): 0.10 -> 0.60",
         "ECM 44771 (Torque Oscillation Module): Enabled -> Disabled",
         "ECM 44776 (Spark Torque Ratio Limit vs. Requestor, Row 14 OSCMOD / Anti-Shuffle): 0.250 -> 1.000",
         "ECM 44607 (Spark Tip-In Torque Control RPM Min): 775 -> 7,500"
+      ]
+    },
+    {
+      "revision": "v027",
+      "filename": "v027-decel-spark-dfco-polish.hpt",
+      "sha256": null,
+      "bytes": null,
+      "parent": "v026-boost-ramp-antishuffle.hpt",
+      "rollback": "v026-boost-ramp-antishuffle.hpt",
+      "status": "Build sheet ready; unbuilt and unvalidated. Parent/rollback: v026-boost-ramp-antishuffle.hpt used for WOT-v010.",
+      "summary": "Final hardware-cap polish on v026: lowers DFCO Closed Throttle Delay Extended (ECM 44497) to 0.25 s and fills the 3,000 RPM decel spark valley in ECM 44605 (Row 60 & 100) to 13.00/14.00 deg.",
+      "parameter_changes": [
+        "ECM 44497 (DFCO Closed Throttle Delay Extended): 1.00 -> 0.25 s",
+        "ECM 44605 (Spark Decel vs. RPM vs. ECT, Row 60 & 100 @ 2,000/3,000 RPM): 12.00/5.00 -> 13.00/14.00 deg"
       ]
     }
   ],
