@@ -4,9 +4,11 @@ All tune binaries (`.hpt`) and calibration documentation live here.
 
 ### Revision Guides
 
-- **Next Trial (`v025`):** [Upper WOT Fuel Safety Enrich + Off-Boost VCT Build Sheet](v025-upper-wot-fuel-safety-README.md). Enriches `ECM 12163` at `3.80 V` (`+4.0%`, `152.50 -> 158.60 lb/h`) and `4.80 V` (`+5.0%`, `292.00 -> 306.60 lb/h`) and optimizes `ECM 44412` (off-boost VCT) on `v024` to pull `3.8–4.2 V` back into `~11.2–11.5 AFR` amid stock-pump `FRPS` sag (`31.6–32.9 psi`) while improving low-end torque without cruise EGR.
+- **Next Trial (`v026`):** [Boost Fuel Ramp + Anti-Shuffle Fix Build Sheet](v026-boost-ramp-antishuffle-README.md). Raises `ECM 44504` (`0.10 -> 0.60`), disables `ECM 44771`, sets `ECM 44776` Row 14 to `1.000`, and raises `ECM 44607` (`775 -> 7,500 RPM`) on `v025` to eliminate `2.0–2.4 s` boost OL fuel ramp lag and `10 Hz` anti-shuffle spark chop.
 
-- **Latest Logged (`v024`):** [Pre-Boost Spark Restoration Build Sheet](v024-preboost-spark-README.md). Logged in `logs/WOT-v008.hpl` (pre-boost spark `14.0–18.5°` passed with `0` KR and boost `Blk - Spk <= 1.42°`, but `FRPS` sagged to `31.6–32.9 psi` above `5,100 RPM`, leaning `3.8–4.2 V` to `11.75–12.36 AFR`); parent and rollback for `v025`.
+- **Latest Logged (`v025`):** [Upper WOT Fuel Safety Enrich + Off-Boost VCT Build Sheet](v025-upper-wot-fuel-safety-README.md). Logged in `logs/WOT-v009.hpl` (`3.8–4.2 V` WOT fixed at `10.97 AFR`, `FRPS >= 34.1 psi`, `Blk - Spk <= 1.25°`, `STFT -1.66% to +1.33%`, uncovered `2.0–2.4 s` OL fuel ramp lag and `72` `Torque Control` spark-chop events); parent and rollback for `v026`.
+
+- **Prior Logged (`v024`):** [Pre-Boost Spark Restoration Build Sheet](v024-preboost-spark-README.md). Logged in `logs/WOT-v008.hpl` (pre-boost spark `14.0–18.5°` passed with `0` KR and boost `Blk - Spk <= 1.42°`, but `FRPS` sagged to `31.6–32.9 psi` above `5,100 RPM`, leaning `3.8–4.2 V` to `11.75–12.36 AFR`); parent and rollback for `v025`.
 
 - **Current Final Street Tune (`v023` — Validated):** [WOT Borderline Spark Safety Trim Build Sheet](v023-wot-borderline-spark-trim-README.md). Validated in `tunes/WOT-v006.hpl` (`CL MAF 0.8–2.5 V` `14.49–14.70 AFR`, `WOT 3.0–4.16 V` `10.98–11.47 AFR`, `FRPS >= 34.5 psi`, clean in-gear DFCO, safe `9.0–10.2°` actual WOT spark) and hot-soak validated in `logs/WOT-v007.hpl` (`120 °F IAT / 196 °F ECT`, `STFT -4.35% to +2.07%`, `WOT 10.6–11.65 AFR`, `FPDC 43.3%` med). Complete for current hardware; enforce `<= 5,500–5,600 RPM` shift cap in cool `< 80 °F` weather (`<= 5,800 RPM` warm) until fuel pump upgrade, and stay in gear `2–3 s` on WOT lift until VTA BOV is converted to recirculating BPV / blow-through MAF.
 

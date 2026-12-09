@@ -11,7 +11,7 @@
 
 ## Tune Build Sheets
 
-The latest review is [WOT-v008](docs/2026-12-07-wot-v008-review.md) on `v024`: pre-boost spark (`14.0–18.5°`) passed with `0` KR and boost `Blk - Spk <= 1.42°`, but `FRPS` sagged to `31.6–32.9 psi` above `5,100 RPM`, leaning `3.8–4.2 V` to `11.75–12.36 AFR`. The next ready-to-build tune is [v025 Upper WOT Fuel Safety Enrich](tunes/v025-upper-wot-fuel-safety-README.md). Enforce a **`<= 5,200–5,500 RPM` shift cap** until the in-tank fuel pump is upgraded.
+The latest review is [WOT-v009](docs/2026-12-08-wot-v009-review.md) on `v025`: `3.8–4.2 V` WOT fixed at `10.97 AFR`, `FRPS >= 34.1 psi`, `Blk - Spk <= 1.25°`, and `STFT -1.66% to +1.33%`, while uncovering a `2.0–2.4 s` OL fuel ramp lag and `72` `Torque Control` anti-shuffle spark-chop events. The next ready-to-build tune is [v026 Boost Fuel Ramp + Anti-Shuffle Fix](tunes/v026-boost-ramp-antishuffle-README.md). Enforce a **`<= 5,500 RPM` shift cap** until the in-tank fuel pump is upgraded.
 
 Nic confirmed **`v006`** for the November 23 logs after the upstream O₂ replacement. Warm parked idle held near 950 RPM. The first light-throttle drive had three closed-throttle dips below 650 RPM. Nic subsequently confirmed the combined `v007` + `v008` edits for `Datalog-v019`; recovery remains unstable. Use that combined file as the parent and rollback for `v009`.
 

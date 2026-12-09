@@ -381,12 +381,28 @@
       "bytes": null,
       "parent": "v024-preboost-spark.hpt",
       "rollback": "v024-preboost-spark.hpt",
-      "status": "Build sheet ready; unbuilt and unvalidated. Parent/rollback: v024-preboost-spark.hpt used for WOT-v008.",
+      "status": "Logged in logs/WOT-v009.hpl (3.8-4.2 V WOT fixed at 10.97 AFR, FRPS >= 34.1 psi, Blk-Spk <= 1.25 deg, STFT -1.66% to +1.33%, uncovered 2.0-2.4 s OL fuel ramp lag and 72 Torque Control spark-chop events); parent and rollback for v026; exact .hpt SHA-256 pending.",
       "summary": "Enriches ECM 12163 at 3.80 V (+4.0%, 152.50->158.60 lb/h) and 4.80 V (+5.0%, 292.00->306.60 lb/h) and optimizes ECM 44412 (off-boost VCT) on v024 to pull upper WOT safely back into ~11.2-11.5 AFR amid stock-pump FRPS sag while improving low-end torque without light-cruise EGR or boost reversion.",
       "parameter_changes": [
         "ECM 12163 (MAF Airflow vs. Voltage, 3.80 V): 152.50 -> 158.60 lb/h (+4.0%)",
         "ECM 12163 (MAF Airflow vs. Voltage, 4.80 V): 292.00 -> 306.60 lb/h (+5.0%)",
         "ECM 44412 (VCT Angle vs. RPM vs. Load): reduced light-cruise EGR (Load 0.10-0.30 to 0..-15 deg), increased pre-boost advance (Load 0.40-0.80 @ 2,000-3,500 RPM to -26..-38 deg & -10 deg @ 4,500 RPM Load 0.50-0.70), locked 0.00 deg in boost (>= 4,500 RPM Load >= 0.80)"
+      ]
+    },
+    {
+      "revision": "v026",
+      "filename": "v026-boost-ramp-antishuffle.hpt",
+      "sha256": null,
+      "bytes": null,
+      "parent": "v025-upper-wot-fuel-safety.hpt",
+      "rollback": "v025-upper-wot-fuel-safety.hpt",
+      "status": "Build sheet ready; unbuilt and unvalidated. Parent/rollback: v025-upper-wot-fuel-safety.hpt used for WOT-v009.",
+      "summary": "Speeds up Open Loop Delay Blending Ramp (ECM 44504) and disables anti-shuffle/tip-in Torque Control spark chop (ECM 44771, 44776 Row 14, 44607) on v025 to eliminate 2.0-2.4 s boost OL fuel ramp lag and 10 Hz post-shift spark cuts.",
+      "parameter_changes": [
+        "ECM 44504 (Open Loop Delay Blending Ramp): 0.10 -> 0.60",
+        "ECM 44771 (Torque Oscillation Module): Enabled -> Disabled",
+        "ECM 44776 (Spark Torque Ratio Limit vs. Requestor, Row 14 OSCMOD / Anti-Shuffle): 0.250 -> 1.000",
+        "ECM 44607 (Spark Tip-In Torque Control RPM Min): 775 -> 7,500"
       ]
     }
   ],
