@@ -4,7 +4,7 @@ All tune binaries (`.hpt`) and calibration documentation live here.
 
 ### Revision Guides
 
-- **Next Trial (`v027` — Final Hardware Polish):** [Post-WOT Decel Spark + Extended DFCO Delay Polish Build Sheet](v027-decel-spark-dfco-polish-README.md). Lowers `ECM 44497` (`1.00 -> 0.25 s`) and raises `ECM 44605` `Row 60 & 100` (`2,000/3,000 RPM` -> `13.00/14.00°`) on `v026` for instant post-WOT `Injector Cut` and smooth `2,500–3,400 RPM` decel spark.
+- **Current Final Street Tune (`v027` — Validated):** [Post-WOT Decel Spark + Extended DFCO Delay Polish Build Sheet](v027-decel-spark-dfco-polish-README.md). Validated in `logs/WOT-v011.hpl` (`Closed Thr. Decel` spark @ `2,500–3,400 RPM` fixed to `min 12.0° / med 14.2°`, WOT `2.8–4.0 V` nailed at `10.85–11.21 AFR`, Pull 1 in-gear DFCO clean with `0` stall, Pull 2 at `6,606 RPM` pegged stock pump at `48.0% FPDC / 31.6 psi FRPS`). Complete for current hardware; enforce `<= 5,400–5,500 RPM` shift cap until fuel pump upgrade.
 
 - **Latest Logged (`v026` — Validated):** [Boost Fuel Ramp + Anti-Shuffle Fix Build Sheet](v026-boost-ramp-antishuffle-README.md). Logged in `logs/WOT-v010.hpl` (`0` boost lean ticks `> 11.8 AFR`, `0.50 s` OL ramp, `0` driving/WOT `Torque Control` chop, WOT `10.71–11.10 AFR`, `FRPS 33.6–35.5 psi`, `FPDC 45.1–45.5%` at `5,600 RPM`); parent and rollback for `v027`.
 

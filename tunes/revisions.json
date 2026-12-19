@@ -412,7 +412,7 @@
       "bytes": null,
       "parent": "v026-boost-ramp-antishuffle.hpt",
       "rollback": "v026-boost-ramp-antishuffle.hpt",
-      "status": "Build sheet ready; unbuilt and unvalidated. Parent/rollback: v026-boost-ramp-antishuffle.hpt used for WOT-v010.",
+      "status": "Validated in logs/WOT-v011.hpl — FINAL street tune for current stock-pump + VTA-BOV hardware (Closed Thr. Decel spark @ 2,500-3,400 RPM fixed to min 12.0 / med 14.2 deg, WOT 2.8-4.0 V nailed at 10.85-11.21 AFR, Pull 1 in-gear DFCO clean with 0 stall, Pull 2 at 6,606 RPM pegged stock pump at 48.0% FPDC / 31.6 psi FRPS); exact .hpt SHA-256 pending.",
       "summary": "Final hardware-cap polish on v026: lowers DFCO Closed Throttle Delay Extended (ECM 44497) to 0.25 s and fills the 3,000 RPM decel spark valley in ECM 44605 (Row 60 & 100) to 13.00/14.00 deg.",
       "parameter_changes": [
         "ECM 44497 (DFCO Closed Throttle Delay Extended): 1.00 -> 0.25 s",
