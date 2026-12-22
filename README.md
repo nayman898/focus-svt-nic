@@ -11,7 +11,7 @@
 
 ## Tune Build Sheets
 
-The latest review is [WOT-v011](docs/2026-12-19-wot-v011-review.md) on **[v027](tunes/v027-decel-spark-dfco-polish-README.md)**, signing off **`v027` as complete for the current hardware** (`Closed Thr. Decel` spark fixed to `min 12.0° / med 14.2°`, WOT `2.8–4.0 V` nailed at `10.85–11.21 AFR`, Pull 1 in-gear DFCO clean with `0` stall; Pull 2 at `6,606 RPM` pegged stock pump at `48.0% FPDC / 31.6 psi FRPS`). Enforce a **`<= 5,400–5,500 RPM` shift cap** until the in-tank fuel pump is upgraded.
+The latest review is [WOT-v011](docs/2026-12-19-wot-v011-review.md) on **[v027](tunes/v027-decel-spark-dfco-polish-README.md)**, signing off **`v027` as complete for the current hardware** (`Closed Thr. Decel` spark fixed to `min 12.0° / med 14.2°`, WOT `2.8–4.0 V` nailed at `10.85–11.21 AFR`, Pull 1 in-gear DFCO clean with `0` stall; Pull 2 at `6,606 RPM` pegged stock pump at `48.0% FPDC / 31.6 psi FRPS`). An optional spool-in fueling + VCT trial is ready at [v028 Spool-In Fueling + VCT Polish](tunes/v028-spool-fuel-vct-README.md). Enforce a **`<= 5,400–5,500 RPM` shift cap** until the in-tank fuel pump is upgraded.
 
 Nic confirmed **`v006`** for the November 23 logs after the upstream O₂ replacement. Warm parked idle held near 950 RPM. The first light-throttle drive had three closed-throttle dips below 650 RPM. Nic subsequently confirmed the combined `v007` + `v008` edits for `Datalog-v019`; recovery remains unstable. Use that combined file as the parent and rollback for `v009`.
 

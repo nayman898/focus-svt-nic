@@ -418,6 +418,21 @@
         "ECM 44497 (DFCO Closed Throttle Delay Extended): 1.00 -> 0.25 s",
         "ECM 44605 (Spark Decel vs. RPM vs. ECT, Row 60 & 100 @ 2,000/3,000 RPM): 12.00/5.00 -> 13.00/14.00 deg"
       ]
+    },
+    {
+      "revision": "v028",
+      "filename": "v028-spool-fuel-vct.hpt",
+      "sha256": null,
+      "bytes": null,
+      "parent": "v027-decel-spark-dfco-polish.hpt",
+      "rollback": "v027-decel-spark-dfco-polish.hpt",
+      "status": "Build sheet ready; unbuilt and unvalidated. Parent/rollback: v027-decel-spark-dfco-polish.hpt used for WOT-v011.",
+      "summary": "Optional spool-in fueling + mild VCT nudge on v027: leans ECM 44511 (31.2-68.4% TPS) at 2,500 RPM to 0.85 lambda and 3,500 RPM to 0.80 lambda for NA torque and exhaust enthalpy, and nudges ECM 44412 Load 0.80 @ 3,500/4,500 RPM to -32/-6 deg while keeping full-boost Load 1.00 locked at 0.00 deg.",
+      "parameter_changes": [
+        "ECM 44511 (Fuel Base vs. RPM vs. TPS, 31.2-68.4% @ 2,500 RPM): 0.76-0.80 -> 0.85 lambda",
+        "ECM 44511 (Fuel Base vs. RPM vs. TPS, 39.1-68.4% @ 3,500 RPM): 0.76 -> 0.80 lambda",
+        "ECM 44412 (VCT Angle vs. RPM vs. Load, Load 0.80 @ 3,500/4,500 RPM): -26.00/0.00 -> -32.00/-6.00 deg"
+      ]
     }
   ],
   "reference_files": [
