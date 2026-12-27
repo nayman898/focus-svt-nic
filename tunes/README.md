@@ -4,7 +4,9 @@ All tune binaries (`.hpt`) and calibration documentation live here.
 
 ### Revision Guides
 
-- **Next Trial (`v028` — Spool-In Fueling + VCT Polish):** [Spool-In Fueling + VCT Polish Build Sheet](v028-spool-fuel-vct-README.md). Leans `ECM 44511` (`31.2%–68.4%` @ `2,500/3,500 RPM` -> `0.85/0.80 λ`) and nudges `ECM 44412` (`Load 0.80` @ `3,500/4,500 RPM` -> `-32/-6°`) on `v027` for stronger pre-boost torque and spool enthalpy while keeping full boost (`4,000–7,400 RPM`, `Load 1.00`) untouched.
+- **Next Trial (`v029` — Mid-Cruise MAF Polish + DFCO Gate Audit):** [Mid-Cruise MAF Polish + DFCO Gate Audit Build Sheet](v029-mid-maf-dfco-audit-README.md). Smooth `+3.2% to +4.8%` bump on `ECM 12163` (`1.60–2.40 V` only) and DFCO gate audit (`2290/2291/44491/44496/44497`) on `v028`; reconnect `AEM` wideband before next WOT pull.
+
+- **Latest Logged (`v028` — Validated):** [Spool-In Fueling + VCT Polish Build Sheet](v028-spool-fuel-vct-README.md). Logged in `logs/WOT-v012.hpl` (`68 °F` cold start clean, `v028` `0.80/0.76 λ` step verified via `IPW/Load`, Pull 1 to `5,701 RPM` / `Load 1.640` held `43.3% FPDC` / `34.1 psi FRPS` / `max Blk-Spk 1.23°`, `v027` decel spark `13.5–13.8°`; `AEM` wideband logged `0` samples, steady `1.6–2.4 V` `STFT +3.0% to +6.0%`, `DFCO 1` engaged at `2,240 RPM / 20.7 mph`); parent and rollback for `v029`.
 
 - **Current Final Street Tune (`v027` — Validated):** [Post-WOT Decel Spark + Extended DFCO Delay Polish Build Sheet](v027-decel-spark-dfco-polish-README.md). Validated in `logs/WOT-v011.hpl` (`Closed Thr. Decel` spark @ `2,500–3,400 RPM` fixed to `min 12.0° / med 14.2°`, WOT `2.8–4.0 V` nailed at `10.85–11.21 AFR`, Pull 1 in-gear DFCO clean with `0` stall, Pull 2 at `6,606 RPM` pegged stock pump at `48.0% FPDC / 31.6 psi FRPS`). Complete for current hardware; enforce `<= 5,400–5,500 RPM` shift cap until fuel pump upgrade.
 

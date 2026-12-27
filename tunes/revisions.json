@@ -426,12 +426,26 @@
       "bytes": null,
       "parent": "v027-decel-spark-dfco-polish.hpt",
       "rollback": "v027-decel-spark-dfco-polish.hpt",
-      "status": "Build sheet ready; unbuilt and unvalidated. Parent/rollback: v027-decel-spark-dfco-polish.hpt used for WOT-v011.",
+      "status": "Logged in logs/WOT-v012.hpl (68 F cold start clean, v028 0.80/0.76 lambda step verified via IPW/Load, Pull 1 to 5,701 RPM / Load 1.640 held 43.3% FPDC / 34.1 psi FRPS / max Blk-Spk 1.23 deg with clean DFCO, v027 decel spark 13.5-13.8 deg verified; AEM wideband logged 0 samples, steady 1.6-2.4 V STFT +3.0% to +6.0% lean, and DFCO 1 engaged at 2,240 RPM / 20.7 mph); parent and rollback for v029; exact .hpt SHA-256 pending.",
       "summary": "Optional spool-in fueling + mild VCT nudge on v027: leans ECM 44511 (31.2-68.4% TPS) at 2,500 RPM to 0.85 lambda and 3,500 RPM to 0.80 lambda for NA torque and exhaust enthalpy, and nudges ECM 44412 Load 0.80 @ 3,500/4,500 RPM to -32/-6 deg while keeping full-boost Load 1.00 locked at 0.00 deg.",
       "parameter_changes": [
         "ECM 44511 (Fuel Base vs. RPM vs. TPS, 31.2-68.4% @ 2,500 RPM): 0.76-0.80 -> 0.85 lambda",
         "ECM 44511 (Fuel Base vs. RPM vs. TPS, 39.1-68.4% @ 3,500 RPM): 0.76 -> 0.80 lambda",
         "ECM 44412 (VCT Angle vs. RPM vs. Load, Load 0.80 @ 3,500/4,500 RPM): -26.00/0.00 -> -32.00/-6.00 deg"
+      ]
+    },
+    {
+      "revision": "v029",
+      "filename": "v029-mid-maf-dfco-audit.hpt",
+      "sha256": null,
+      "bytes": null,
+      "parent": "v028-spool-fuel-vct.hpt",
+      "rollback": "v028-spool-fuel-vct.hpt",
+      "status": "Build sheet ready; unbuilt and unvalidated. Parent/rollback: v028-spool-fuel-vct.hpt used for WOT-v012.",
+      "summary": "Applies a smooth +3.2% to +4.8% bump on ECM 12163 (1.60-2.40 V only) to fix the +3.0% to +6.0% steady-state mid-cruise lean shift after v025/v028 VCT changes, and audits/restores DFCO gates (2290/2291/44491/44496/44497) while leaving WOT MAF untouched until AEM wideband is reconnected.",
+      "parameter_changes": [
+        "ECM 12163 (MAF Airflow vs. Voltage, 1.60/1.80/2.00/2.20/2.40 V): 16.74/21.97/28.19/35.43/44.22 -> 17.50/23.02/29.25/36.95/45.65 lb/h (+3.2% to +4.8%)",
+        "Audit/restore DFCO gates: ECM 2290 = 3,000 RPM, ECM 2291 = 2,600 RPM, ECM 44491 = 25.00 mph, ECM 44496/44497 = 0.25 s"
       ]
     }
   ],
