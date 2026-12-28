@@ -11,7 +11,7 @@
 
 ## Tune Build Sheets
 
-The latest review is [WOT-v012](docs/2026-12-27-wot-v012-review.md) on `v028`: `68 °F` cold start clean, `v028` `0.80/0.76 λ` step verified via `IPW/Load`, Pull 1 to `5,701 RPM` held `43.3% FPDC` / `34.1 psi FRPS` / `max Blk-Spk 1.23°`, and `v027` decel spark held `13.5–13.8°`. **`AEM` wideband (`40001`) logged `0` samples**—reconnect before WOT. The next ready-to-build tune is [v029 Mid-Cruise MAF Polish + DFCO Gate Audit](tunes/v029-mid-maf-dfco-audit-README.md). Enforce a **`<= 5,500–5,600 RPM` shift cap** until the in-tank fuel pump is upgraded.
+The latest review is [WOT-v013](docs/2026-12-27-wot-v013-review.md) on **[v029](tunes/v029-mid-maf-dfco-audit-README.md)**, signing off **`v029` as the final street tune for the current hardware** (`0` stalls in `17.5 min`, steady CL `STFT` `-1.01% to +1.58%`, Pull 1 `12.0–12.4` off-boost -> `11.08–11.40 AFR` in boost with `0.0°` knock retard and `34.1–37.6 psi FRPS`, `FPDC 44.5% @ 5,560 RPM`). Enforce a **`<= 5,500–5,600 RPM` shift cap** until the in-tank fuel pump is upgraded.
 
 Nic confirmed **`v006`** for the November 23 logs after the upstream O₂ replacement. Warm parked idle held near 950 RPM. The first light-throttle drive had three closed-throttle dips below 650 RPM. Nic subsequently confirmed the combined `v007` + `v008` edits for `Datalog-v019`; recovery remains unstable. Use that combined file as the parent and rollback for `v009`.
 

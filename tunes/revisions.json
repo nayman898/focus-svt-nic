@@ -441,7 +441,7 @@
       "bytes": null,
       "parent": "v028-spool-fuel-vct.hpt",
       "rollback": "v028-spool-fuel-vct.hpt",
-      "status": "Build sheet ready; unbuilt and unvalidated. Parent/rollback: v028-spool-fuel-vct.hpt used for WOT-v012.",
+      "status": "Validated in logs/WOT-v013.hpl — FINAL street tune for current hardware (0 stalls in 17.5 min, steady CL STFT 10-45 g/s -1.01% to +1.58%, Pull 1 2,670->5,919 RPM nailed 12.0-12.4 off-boost -> 11.08-11.40 AFR in boost with 0.0 deg knock retard and 34.1-37.6 psi FRPS; FPDC hits 44.5% at 5,560 RPM and 46.0-47.2% at 5,700-5,919 RPM); exact .hpt SHA-256 pending.",
       "summary": "Applies a smooth +3.2% to +4.8% bump on ECM 12163 (1.60-2.40 V only) to fix the +3.0% to +6.0% steady-state mid-cruise lean shift after v025/v028 VCT changes, and audits/restores DFCO gates (2290/2291/44491/44496/44497) while leaving WOT MAF untouched until AEM wideband is reconnected.",
       "parameter_changes": [
         "ECM 12163 (MAF Airflow vs. Voltage, 1.60/1.80/2.00/2.20/2.40 V): 16.74/21.97/28.19/35.43/44.22 -> 17.50/23.02/29.25/36.95/45.65 lb/h (+3.2% to +4.8%)",
